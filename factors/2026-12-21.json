@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-21",
+ "factors": [
+  {
+   "emoji": "🌑",
+   "name": "Avatar Monochrome Mystery",
+   "question": "Does the profile picture use a strict black-and-white palette to project absolute seriousness?"
+  },
+  {
+   "emoji": "🎖️",
+   "name": "Excessive Badge Density",
+   "question": "How close is the README to collapsing under the sheer weight of tiny status icons?"
+  },
+  {
+   "emoji": "‼️",
+   "name": "Bio Punctuation Panic",
+   "question": "Does the bio rely entirely on exclamation marks to convey boundless artificial enthusiasm?"
+  },
+  {
+   "emoji": "💌",
+   "name": "Greeting Card Energy",
+   "question": "Does the profile open with a welcoming statement so aggressively polite it feels suspicious?"
+  },
+  {
+   "emoji": "🔲",
+   "name": "Corner Shadow Depth",
+   "question": "Does the avatar feature lighting choices that suggest the subject is hiding from ambient glare?"
+  }
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "1",
+ "source": "generated",
+ "theme": "Pixelated aesthetics and terminal chaos"
+}
