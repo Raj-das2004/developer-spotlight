@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https: data:; style-src 'unsafe-inline'"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="https://raw.githubusercontent.com/bortlesboat/bortlesboat/HEAD/" target="_blank"><style>
+body{margin:0;padding:28px 36px 40px;background:#0d1117;color:#e6edf3;font:15px/1.6 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;word-wrap:break-word}
+a{color:#4493f8}img,video{max-width:100%}h1,h2{border-bottom:1px solid #3d444d;padding-bottom:.3em}
+h1,h2,h3,h4{margin:1.2em 0 .6em}table{border-collapse:collapse;display:block;overflow:auto}
+td,th{border:1px solid #3d444d;padding:6px 13px}pre{background:#151b23;padding:14px;overflow:auto;border-radius:6px}
+code{background:#656c7633;padding:.15em .35em;border-radius:6px;font-size:90%}pre code{background:none;padding:0}
+blockquote{margin:0;padding:0 1em;color:#9198a1;border-left:.25em solid #3d444d}hr{border:0;border-top:1px solid #3d444d}
+</style></head><body><h1 dir="auto">Andrew Barnes</h1>
+<p dir="auto"><strong>FP&amp;A and strategic finance</strong> · <a href="https://www.linkedin.com/in/andrew-barnes-705a08195/" rel="nofollow">LinkedIn</a> · <a href="https://bortlesboat.github.io/" rel="nofollow">Portfolio</a></p>
+<p dir="auto">I’m a lead financial analyst. I work with budget owners on annual plans, monthly forecasts and decisions about hiring and vendor costs.</p>
+<p dir="auto">I streamlined monthly reporting from ten data pulls to one. Budget owners could see results within hours of accounting close.</p>
+<h2 dir="auto">Can we reallocate the unused marketing budget?</h2>
+<p dir="auto">In my sample SaaS budget, revenue hit plan and marketing spend came in 40% below budget. I’d hold off on reallocating it. Hosting and support software both ran over budget, and a delayed campaign could wipe out January’s gain.</p>
+<p dir="auto"><a href="forecast-review/README.md">Read the forecast memo and try the Excel model</a>. I built <a href="https://bortlesboat.github.io/variance-memo/" rel="nofollow">Finance File Triage</a> to flag variances and trace them to the original spreadsheet rows. Select <strong>Load demo sample</strong> to follow along.</p>
+<h2 dir="auto">Do Anthropic’s Economic Index figures tie to the data?</h2>
+<p dir="auto">I recomputed 25 figures from the December 2026 release, and all 25 tie. The income chart took two details the release leaves out: which GDP figures it uses and which countries it includes.</p>
+<p dir="auto"><a href="https://github.com/Bortlesboat/economic-index-tieout">Read the tie-out</a>.</p>
+<h2 dir="auto">Code I’ve contributed</h2>
+<ul dir="auto">
+<li><strong><a href="https://github.com/anthropics/claude-agent-sdk-python/pull/642" data-hovercard-type="pull_request" data-hovercard-url="/anthropics/claude-agent-sdk-python/pull/642/hovercard">Anthropic’s Claude Agent SDK</a></strong> · Fixed a shutdown race that could lose the last message in a session.</li>
+<li><strong><a href="https://github.com/openai/openai-python/pull/2993" data-hovercard-type="pull_request" data-hovercard-url="/openai/openai-python/pull/2993/hovercard">OpenAI’s Python SDK</a></strong> · Made a response-format helper public, so people no longer import it from a private module.</li>
+<li><strong><a href="https://github.com/n8n-io/n8n/pull/40724" data-hovercard-type="pull_request" data-hovercard-url="/n8n-io/n8n/pull/40724/hovercard">n8n’s QuickBooks node</a></strong> · Fixed filtered requests that could drop matching records when returning all results.</li>
+<li><strong><a href="https://github.com/googleapis/google-cloud-go/pull/21155" data-hovercard-type="pull_request" data-hovercard-url="/googleapis/google-cloud-go/pull/21155/hovercard">Google’s BigQuery client for Go</a></strong> · Decoded NUMERIC values about three times faster in its benchmark by skipping a round trip through text.</li>
+<li><strong><a href="https://github.com/fivetran/dbt_stripe/pull/163" data-hovercard-type="pull_request" data-hovercard-url="/fivetran/dbt_stripe/pull/163/hovercard">Fivetran’s Stripe models</a></strong> · Fixed a SQL calculation that dropped fractional invoice prices. A line totaling 21 across five units now gives a unit price of 4.2 instead of 4.</li>
+<li><strong><a href="https://github.com/pmorissette/ffn/pull/299" data-hovercard-type="pull_request" data-hovercard-url="/pmorissette/ffn/pull/299/hovercard">ffn</a></strong> · Fixed a bug where a gap in one investment’s price history changed the performance statistics of another.</li>
+</ul>
+<h2 dir="auto">Bitcoin tools I maintain</h2>
+<p dir="auto">I maintain <a href="https://github.com/Bortlesboat/bitcoin-mcp">bitcoin-mcp</a> and <a href="https://github.com/Bortlesboat/bitcoin-api">bitcoin-api</a>. The first connects AI clients to Bitcoin data. The second is a fee and mempool API you can host yourself.</p>
+<p dir="auto">When I upgraded both projects to MCP SDK 2, I checked them on Python 3.10 through 3.12. The <a href="https://github.com/Bortlesboat/bitcoin-mcp/actions/runs/38087588041">MCP integration tests</a> exercised five tools against Bitcoin Core and Knots. The <a href="https://github.com/Bortlesboat/bitcoin-api/actions/runs/38087581713">API checks</a> ran a dependency audit and the test suite on each Python version.</p>
+<p dir="auto">Report security issues privately through the <a href="https://github.com/Bortlesboat/bitcoin-mcp/blob/main/SECURITY.md">bitcoin-mcp policy</a> or the <a href="https://github.com/Bortlesboat/bitcoin-api/blob/master/SECURITY.md">bitcoin-api policy</a>.</p>
+<h2 dir="auto">Other projects</h2>
+<p dir="auto">I built <a href="https://github.com/Bortlesboat/x402-insights">Agent Payment Ledger</a> to trace approvals, retries and payments in automated workflows, and <a href="https://github.com/Bortlesboat/qlib-options">qlib-options</a> to collect daily options data for research.</p>
+<p dir="auto"><a href="github-contributions.md">More contributions</a> · <a href="bitcoin-research/README.md">Bitcoin research</a></p></body></html>
