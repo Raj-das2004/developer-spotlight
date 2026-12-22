@@ -1,0 +1,197 @@
+<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https: data:; style-src 'unsafe-inline'"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="https://raw.githubusercontent.com/dgenio/dgenio/HEAD/" target="_blank"><style>
+body{margin:0;padding:28px 36px 40px;background:#0d1117;color:#e6edf3;font:15px/1.6 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;word-wrap:break-word}
+a{color:#4493f8}img,video{max-width:100%}h1,h2{border-bottom:1px solid #3d444d;padding-bottom:.3em}
+h1,h2,h3,h4{margin:1.2em 0 .6em}table{border-collapse:collapse;display:block;overflow:auto}
+td,th{border:1px solid #3d444d;padding:6px 13px}pre{background:#151b23;padding:14px;overflow:auto;border-radius:6px}
+code{background:#656c7633;padding:.15em .35em;border-radius:6px;font-size:90%}pre code{background:none;padding:0}
+blockquote{margin:0;padding:0 1em;color:#9198a1;border-left:.25em solid #3d444d}hr{border:0;border-top:1px solid #3d444d}
+</style></head><body><h1 dir="auto">Hi, I'm Diogo</h1>
+<p dir="auto"><strong>Open-source building blocks for reliable, predictable AI agents — context<br>
+control, deterministic execution, tool-call policy, and pre-merge code checks.</strong></p>
+<p dir="auto">I build open-source infrastructure for reliable AI agents. The focus is on<br>
+making agent behavior predictable: controlling context, running deterministic<br>
+work without an LLM in the loop, enforcing what tools are allowed to do, and<br>
+checking generated code before it ships. The repos below are independent but<br>
+designed to fit together.</p>
+<blockquote>
+<p dir="auto">📖 <strong>New here? Read the overview</strong> —<br>
+<a href="https://pub.towardsai.net/the-weaver-stack-one-contract-layer-for-safe-llm-agents-7f733cad5eac" rel="nofollow">The Weaver Stack: One Contract Layer for Safe LLM Agents</a><br>
+explains why these repos exist and how they compose.</p>
+</blockquote>
+<h2 dir="auto">Selected writing</h2>
+<ul dir="auto">
+<li><strong><a href="writing/production-ai/what-did-your-agent-security-test-prove.md">Your Agent Passed the Security Test. What Did You Actually Prove?</a></strong> — what tool authorization tests demonstrate, what remains unproven, and a six-field review worksheet. Includes public, reproducible AgentFence/VeriCordon examples.</li>
+<li><a href="https://pub.towardsai.net/the-weaver-stack-one-contract-layer-for-safe-llm-agents-7f733cad5eac" rel="nofollow">The Weaver Stack: One Contract Layer for Safe LLM Agents</a> — earlier architecture overview.</li>
+</ul>
+<h2 dir="auto">Start here</h2>
+<p dir="auto">Pick the repo that matches the problem you have. I label labs, experiments,<br>
+and active incubations explicitly so you can distinguish reusable tools from<br>
+research hypotheses and reference material.</p>
+<h3 dir="auto">Libraries and tools</h3>
+<ul dir="auto">
+<li><strong>My agent has too many tools or oversized tool outputs</strong> →<br>
+<a href="https://github.com/dgenio/contextweaver">contextweaver</a> compiles large tool<br>
+catalogs into bounded choices and firewalls big tool results to keep prompts<br>
+within budget.</li>
+<li><strong>My agent keeps repeating the same tool sequence</strong> →<br>
+<a href="https://github.com/dgenio/ChainWeaver">ChainWeaver</a> compiles those repeated<br>
+paths into typed, deterministic flows so the LLM is not re-invoked between<br>
+steps that never change.</li>
+<li><strong>I want to control what an agent's tool calls are allowed to do</strong> →<br>
+<a href="https://github.com/dgenio/AgentFence">AgentFence</a> is a standalone local MCP<br>
+policy firewall; <a href="https://github.com/dgenio/agent-kernel">agent-kernel</a> is an<br>
+embeddable capability/policy layer for your own runtime.</li>
+<li><strong>I want to catch risky AI-generated code before merge</strong> →<br>
+<a href="https://github.com/dgenio/VibeGuard">VibeGuard</a> is an offline pre-merge gate<br>
+for security risks and AI-generation artifacts in a diff.</li>
+<li><strong>My coding agent keeps repeating a failure already corrected in review</strong> →<br>
+<a href="https://github.com/dgenio/lessonweaver">lessonweaver</a> is an <strong>incubating<br>
+product hypothesis</strong>: it is testing whether evidence-backed change selection<br>
+adds value beyond an equally capable human choosing the smallest intervention<br>
+(nothing, an instruction, a Skill, or deterministic enforcement). Its public<br>
+experiment/kill criteria are versioned in the repo; it should not yet be read<br>
+as proven “self-improving agents.”</li>
+<li><strong>I want portable assurance for a high-risk agent action</strong> →<br>
+<a href="https://github.com/dgenio/intentflow">intentflow</a> is an <strong>incubating research<br>
+hypothesis</strong>. v0 is a legacy/experimental reference runtime; v1 first tests<br>
+whether a minimal action-assurance contract adds material value beyond a<br>
+strong policy + exact request/approval/receipt + signed-attestation baseline.<br>
+If that comparison fails, the protocol/language direction is explicitly meant<br>
+to shrink or stop.</li>
+<li><strong>I want these components to interoperate without adopting all of them</strong> →<br>
+<a href="https://github.com/dgenio/weaver-spec">weaver-spec</a> defines the<br>
+language-agnostic contracts and shared vocabulary that contextweaver,<br>
+ChainWeaver, and agent-kernel build on, so each stays independently usable.</li>
+<li><strong>I want to evaluate a decision policy on logged data before rolling it out</strong> →<br>
+<a href="https://github.com/dgenio/skdr-eval">skdr-eval</a> estimates how a candidate<br>
+recommender, routing, or targeting policy would perform offline, with<br>
+diagnostics on whether the estimate can be trusted. It is an experimental<br>
+applied-ML project, separate from the agent-runtime libraries above.</li>
+</ul>
+<h3 dir="auto">Labs and reference architectures</h3>
+<p dir="auto">Use these to learn, compare, or adapt patterns rather than as drop-in runtime<br>
+dependencies:</p>
+<ul dir="auto">
+<li><strong>I want a reproducible lab for comparing agent-routing policies</strong> →<br>
+<a href="https://github.com/dgenio/agent-routing-eval-lab">agent-routing-eval-lab</a><br>
+is a reference evaluation harness for routing experiments and rollout<br>
+evidence.</li>
+<li><strong>I want hands-on examples of agent-security failures and controls</strong> →<br>
+<a href="https://github.com/dgenio/mcp-agent-security-dojo">mcp-agent-security-dojo</a><br>
+is an educational security lab with vulnerable and governed scenarios.</li>
+<li><strong>I want to see the governance pieces assembled into one reference system</strong> →<br>
+<a href="https://github.com/dgenio/enterprise-agent-control-plane">enterprise-agent-control-plane</a><br>
+is a reference architecture for an auditable agent control plane.</li>
+</ul>
+<h2 dir="auto">Portfolio map</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Project</th>
+<th>Type</th>
+<th>Best fit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/dgenio/contextweaver">contextweaver</a></td>
+<td>Library</td>
+<td>Context and tool-budget control</td>
+</tr>
+<tr>
+<td><a href="https://github.com/dgenio/ChainWeaver">ChainWeaver</a></td>
+<td>Library</td>
+<td>Deterministic repeated workflows</td>
+</tr>
+<tr>
+<td><a href="https://github.com/dgenio/AgentFence">AgentFence</a></td>
+<td>CLI / proxy</td>
+<td>MCP tool-call policy enforcement</td>
+</tr>
+<tr>
+<td><a href="https://github.com/dgenio/agent-kernel">agent-kernel</a></td>
+<td>Library</td>
+<td>Embedded capabilities and authorization</td>
+</tr>
+<tr>
+<td><a href="https://github.com/dgenio/VibeGuard">VibeGuard</a></td>
+<td>CLI / CI gate</td>
+<td>Pre-merge AI-code checks</td>
+</tr>
+<tr>
+<td><a href="https://github.com/dgenio/lessonweaver">lessonweaver</a></td>
+<td><strong>Incubating product</strong></td>
+<td>Evidence-backed intervention selection for recurring coding-agent failures</td>
+</tr>
+<tr>
+<td><a href="https://github.com/dgenio/intentflow">intentflow</a></td>
+<td><strong>Incubating research / legacy v0</strong></td>
+<td>Test portable action-assurance contracts against strong baselines</td>
+</tr>
+<tr>
+<td><a href="https://github.com/dgenio/weaver-spec">weaver-spec</a></td>
+<td>Contract spec</td>
+<td>Shared interoperability contracts</td>
+</tr>
+<tr>
+<td><a href="https://github.com/dgenio/skdr-eval">skdr-eval</a></td>
+<td>Experimental library</td>
+<td>Offline policy evaluation</td>
+</tr>
+<tr>
+<td><a href="https://github.com/dgenio/agent-routing-eval-lab">agent-routing-eval-lab</a></td>
+<td>Reference lab</td>
+<td>Routing evaluation</td>
+</tr>
+<tr>
+<td><a href="https://github.com/dgenio/mcp-agent-security-dojo">mcp-agent-security-dojo</a></td>
+<td>Educational lab</td>
+<td>Agent-security exercises</td>
+</tr>
+<tr>
+<td><a href="https://github.com/dgenio/enterprise-agent-control-plane">enterprise-agent-control-plane</a></td>
+<td>Reference architecture</td>
+<td>End-to-end governance patterns</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h2 dir="auto">Incubation discipline</h2>
+<p dir="auto">Two repos currently have explicit falsification gates rather than ordinary<br>
+feature roadmaps:</p>
+<ul dir="auto">
+<li><strong>LessonWeaver:</strong> pilot → preregistered confirmatory experiment → ablation →<br>
+external replication. It graduates only if behavior, safety, product-value,<br>
+complexity, and replication gates all pass against a fair human baseline.</li>
+<li><strong>IntentFlow v1:</strong> strong existing-policy/attestation baseline → adversarial<br>
+corpus → category kill gate. Second verifier, substantial formal-method work,<br>
+and a new <code class="notranslate">.iflow</code> frontend remain blocked until a material assurance gap is<br>
+demonstrated.</li>
+</ul>
+<p dir="auto">A smaller product, an existing-standards profile, or an archived hypothesis is<br>
+a successful incubation outcome when that is what the evidence supports.<br>
+Implementation throughput and GitHub stars are not substitutes for those gates.</p>
+<h2 dir="auto">How they relate</h2>
+<p dir="auto">At a glance, the request path composes as: context control (contextweaver) →<br>
+deterministic execution (ChainWeaver) → authorization (agent-kernel), on shared<br>
+contracts (weaver-spec). AgentFence can enforce at the external MCP boundary.<br>
+VibeGuard, LessonWeaver, skdr-eval, and the labs sit around that core path.<br>
+IntentFlow's future role is deliberately unresolved until its action-assurance<br>
+category experiment passes.</p>
+<ul dir="auto">
+<li><strong>AgentFence and agent-kernel</strong> apply the same idea — deciding whether a tool<br>
+call is allowed — at different integration points. AgentFence is a standalone<br>
+local proxy you put in front of MCP tool traffic; agent-kernel is the<br>
+embeddable library you call from inside your own agent runtime.</li>
+<li><strong>contextweaver, ChainWeaver, agent-kernel, and weaver-spec</strong> are meant to<br>
+compose: ChainWeaver handles deterministic execution, contextweaver controls<br>
+context and token budget, agent-kernel enforces authorization, and<br>
+weaver-spec defines shared contracts. Each can also be used on its own.</li>
+</ul>
+<h2 dir="auto">Contact</h2>
+<p dir="auto">Open to feedback, design discussion, and collaboration. Concrete ways to start:</p>
+<ul dir="auto">
+<li><strong>Found a bug or have a feature request for a specific project?</strong> Open an<br>
+issue on that repo (linked above).</li>
+<li><strong>Have a question, idea, or want to discuss the ecosystem as a whole?</strong> Open<br>
+an issue on this profile repo.</li>
+</ul></body></html>
