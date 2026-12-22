@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https: data:; style-src 'unsafe-inline'"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="https://raw.githubusercontent.com/cangen185-sudo/cangen185-sudo/HEAD/" target="_blank"><style>
+body{margin:0;padding:28px 36px 40px;background:#0d1117;color:#e6edf3;font:15px/1.6 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;word-wrap:break-word}
+a{color:#4493f8}img,video{max-width:100%}h1,h2{border-bottom:1px solid #3d444d;padding-bottom:.3em}
+h1,h2,h3,h4{margin:1.2em 0 .6em}table{border-collapse:collapse;display:block;overflow:auto}
+td,th{border:1px solid #3d444d;padding:6px 13px}pre{background:#151b23;padding:14px;overflow:auto;border-radius:6px}
+code{background:#656c7633;padding:.15em .35em;border-radius:6px;font-size:90%}pre code{background:none;padding:0}
+blockquote{margin:0;padding:0 1em;color:#9198a1;border-left:.25em solid #3d444d}hr{border:0;border-top:1px solid #3d444d}
+</style></head><body><h1 dir="auto">cangen185-sudo</h1>
+<p dir="auto">I work on desktop integrations and data handling in open-source developer tools. I like tracking down bugs that are easy to miss, from a theme switch that overwrites a saved setting to a CSV reader that quietly turns <code class="notranslate">NA</code> into a missing value.</p>
+<p dir="auto"><strong><a href="https://github.com/search?q=is%3Apr+author%3Acangen185-sudo+is%3Amerged&amp;type=pullrequests">68 merged pull requests</a> across 26 repositories</strong> · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Acangen185-sudo+-repo%3Astarsstreaming%2FbeautiCode&amp;type=pullrequests">44 outside beautiCode</a> · As of December 22, 2026</p>
+<h2 dir="auto">Maintenance work at <a href="https://github.com/starsstreaming/beautiCode">beautiCode</a></h2>
+<p dir="auto">As a collaborator, I’ve worked on compatibility across Codex Desktop, WorkBuddy, Doubao Work and DeepSeek Harness. <a href="https://github.com/search?q=repo%3Astarsstreaming%2FbeautiCode+is%3Apr+is%3Amerged+author%3Acangen185-sudo&amp;type=pullrequests">24 of my pull requests have merged</a> as of December 22, 2026.</p>
+<ul dir="auto">
+<li><strong>Integrating overlapping fixes.</strong> I merged <a href="https://github.com/starsstreaming/beautiCode/pull/121" data-hovercard-type="pull_request" data-hovercard-url="/starsstreaming/beautiCode/pull/121/hovercard">the project owner’s compatibility patch</a> and <a href="https://github.com/starsstreaming/beautiCode/pull/122" data-hovercard-type="pull_request" data-hovercard-url="/starsstreaming/beautiCode/pull/122/hovercard">documented how five related pull requests fit together</a>, including how the installer preserves existing user settings.</li>
+<li><strong>Following up on older proposals.</strong> I closed the earlier <a href="https://github.com/starsstreaming/beautiCode/pull/103" data-hovercard-type="pull_request" data-hovercard-url="/starsstreaming/beautiCode/pull/103/hovercard">Doubao Work</a> and <a href="https://github.com/starsstreaming/beautiCode/pull/104" data-hovercard-type="pull_request" data-hovercard-url="/starsstreaming/beautiCode/pull/104/hovercard">WorkBuddy</a> pull requests with notes on what reached the main branch, what was still missing and where to report problems.</li>
+<li><strong>Testing theme switches.</strong> Saving theme A while switching to B could overwrite A’s wallpaper. I <a href="https://github.com/starsstreaming/beautiCode/pull/132" data-hovercard-type="pull_request" data-hovercard-url="/starsstreaming/beautiCode/pull/132/hovercard">fixed the timing issue and added five regression tests</a>. Four failed on the old implementation. All five passed after the fix.</li>
+</ul>
+<h2 dir="auto">Selected contributions to other projects</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Project</th>
+<th>What I changed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/google/langextract/pull/556" data-hovercard-type="pull_request" data-hovercard-url="/google/langextract/pull/556/hovercard">Google LangExtract</a></td>
+<td><a href="https://github.com/google/langextract/issues/558" data-hovercard-type="issue" data-hovercard-url="/google/langextract/issues/558/hovercard">Reported a CSV parsing bug</a> and fixed it so literal values like <code class="notranslate">NA</code>, <code class="notranslate">NULL</code> and IDs with leading zeros survive import.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/bytedance/deer-flow/pull/6334" data-hovercard-type="pull_request" data-hovercard-url="/bytedance/deer-flow/pull/6334/hovercard">ByteDance DeerFlow</a></td>
+<td>Preserved escaped newlines in JSON tool arguments when parsing MindIE responses.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/apache/shardingsphere/pull/40201" data-hovercard-type="pull_request" data-hovercard-url="/apache/shardingsphere/pull/40201/hovercard">Apache ShardingSphere</a></td>
+<td>Kept internal sorting columns out of the result metadata sent to PostgreSQL clients.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/ant-design/ant-design/pull/59482" data-hovercard-type="pull_request" data-hovercard-url="/ant-design/ant-design/pull/59482/hovercard">Ant Design</a></td>
+<td>Fixed a scroll-to-top action that also moved the target window horizontally.</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h2 dir="auto">My projects</h2>
+<ul dir="auto">
+<li><a href="https://github.com/cangen185-sudo/lifeos">LifeOS</a> — A local-first task planner with time tracking and JSON backups. Built with React, TypeScript and IndexedDB.</li>
+<li><a href="https://github.com/cangen185-sudo/campus-agent-lab">Campus Agent Lab</a> — A Python and Streamlit toolkit for reading project READMEs, checking Java and C exercises, and organizing study notes.</li>
+</ul>
+<details>
+<summary>中文简介</summary>
+<p dir="auto">我在开源项目里主要做桌面客户端适配、数据处理和回归测试。在 <a href="https://github.com/starsstreaming/beautiCode">beautiCode</a> 项目中，我参与了多客户端兼容修复，合并过其他作者的代码，也负责整理和关闭已有替代方案的 PR。</p>
+<p dir="auto">比如，用户在保存主题 A 的同时切换到主题 B，两次操作都显示成功，重新打开 A 却看到了 B 的壁纸。我把这个问题写成了可重复运行的测试，复现过程和修复记录都在 <a href="https://github.com/starsstreaming/beautiCode/pull/132" data-hovercard-type="pull_request" data-hovercard-url="/starsstreaming/beautiCode/pull/132/hovercard">#132</a>。</p>
+</details></body></html>
