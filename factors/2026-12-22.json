@@ -2,6 +2,12 @@
  "date": "2026-12-22",
  "factors": [
   {
+   "name": "README Beauty",
+   "emoji": "🎨",
+   "source": "readme",
+   "question": "How colourful, well designed and polished does the README look: banner, colour theme, layout, visuals?"
+  },
+  {
    "emoji": "🔲",
    "name": "Avatar Contrast Extremism",
    "question": "Does this profile image use so much contrast it could burn a hole in my retina?",
@@ -18,12 +24,6 @@
    "name": "Badge Visual Noise",
    "question": "Do the achievement badges create a dazzling mosaic of pure chromatic chaos?",
    "source": "details"
-  },
-  {
-   "emoji": "📐",
-   "name": "Readme Border Complexity",
-   "question": "Are there enough ASCII art dividers in this readme to build a virtual fence?",
-   "source": "readme"
   }
  ],
  "model": "gemini-3.5-flash-lite",
