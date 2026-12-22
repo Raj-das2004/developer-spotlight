@@ -1,0 +1,1981 @@
+<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https: data:; style-src 'unsafe-inline'"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="https://raw.githubusercontent.com/rudycelekli/rudycelekli/HEAD/" target="_blank"><style>
+body{margin:0;padding:28px 36px 40px;background:#0d1117;color:#e6edf3;font:15px/1.6 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;word-wrap:break-word}
+a{color:#4493f8}img,video{max-width:100%}h1,h2{border-bottom:1px solid #3d444d;padding-bottom:.3em}
+h1,h2,h3,h4{margin:1.2em 0 .6em}table{border-collapse:collapse;display:block;overflow:auto}
+td,th{border:1px solid #3d444d;padding:6px 13px}pre{background:#151b23;padding:14px;overflow:auto;border-radius:6px}
+code{background:#656c7633;padding:.15em .35em;border-radius:6px;font-size:90%}pre code{background:none;padding:0}
+blockquote{margin:0;padding:0 1em;color:#9198a1;border-left:.25em solid #3d444d}hr{border:0;border-top:1px solid #3d444d}
+</style></head><body><div align="center" dir="auto">
+<a target="_blank" rel="noopener noreferrer" href="./assets/hero.svg"><img src="./assets/hero.svg" width="100%" alt="Rudy Celekli: AI research, verifiable agent systems, and reliable open source" style="max-width: 100%;"></a>
+<br>
+<p dir="auto"><a href="https://www.linkedin.com/in/rudymizrahi/" rel="nofollow"><img src="https://camo.githubusercontent.com/23bc6e7d86b75e7e6d87e6d043359d15399754de0ffd7617f32ab1552b28dee8/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c494e4b4544494e2d636f6e6e6563742d3042313232303f7374796c653d666f722d7468652d6261646765266c6f676f3d6c696e6b6564696e266c6f676f436f6c6f723d7768697465266c6162656c436f6c6f723d30413636433226636f6c6f723d304231323230" alt="LinkedIn" data-canonical-src="https://img.shields.io/badge/LINKEDIN-connect-0B1220?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=0A66C2&amp;color=0B1220" style="max-width: 100%;"></a><br>
+<a href="https://www.gradiahq.com" rel="nofollow"><img src="https://camo.githubusercontent.com/dee86461dc46b1244525ecfd6707c309a482ce2023fc8ef8f859c2ea22b56f24/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4752414449412d696e646570656e64656e745f41495f72657365617263685f6c61622d3042313232303f7374796c653d666f722d7468652d6261646765266c6162656c436f6c6f723d31334238413626636f6c6f723d304231323230" alt="Gradia" data-canonical-src="https://img.shields.io/badge/GRADIA-independent_AI_research_lab-0B1220?style=for-the-badge&amp;labelColor=13B8A6&amp;color=0B1220" style="max-width: 100%;"></a><br>
+<a href="https://orcid.org/0009-0000-7043-3766" rel="nofollow"><img src="https://camo.githubusercontent.com/de57374a9edeeaef4d46a5d72ab8a85f0530b34b3cf59c0a78f08194fcd4e9a6/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4f524349442d72657365617263685f7265636f72642d3042313232303f7374796c653d666f722d7468652d6261646765266c6f676f3d6f72636964266c6f676f436f6c6f723d7768697465266c6162656c436f6c6f723d41364345333926636f6c6f723d304231323230" alt="ORCID" data-canonical-src="https://img.shields.io/badge/ORCID-research_record-0B1220?style=for-the-badge&amp;logo=orcid&amp;logoColor=white&amp;labelColor=A6CE39&amp;color=0B1220" style="max-width: 100%;"></a><br>
+<a href="https://github.com/rudycelekli?tab=followers"><img src="https://camo.githubusercontent.com/c3db0f9d6149e6d3b3358623b0cd7cc69b8ad005badd882f0f1a5227572a2d19/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f666f6c6c6f776572732f7275647963656c656b6c693f7374796c653d666f722d7468652d6261646765266c6f676f3d676974687562266c6162656c3d464f4c4c4f57266c6162656c436f6c6f723d37433341454426636f6c6f723d304231323230" alt="Follow" data-canonical-src="https://img.shields.io/github/followers/rudycelekli?style=for-the-badge&amp;logo=github&amp;label=FOLLOW&amp;labelColor=7C3AED&amp;color=0B1220" style="max-width: 100%;"></a></p>
+
+<p align="center" dir="auto">
+  <a href="https://www.star-history.com/rudycelekli" rel="nofollow">
+    <themed-picture data-catalyst-inline="true"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://camo.githubusercontent.com/7f2e2ec93487d85a20714b7f88080900ec2cb3a645f1c17b265f578a873fec0f/68747470733a2f2f6170692e737461722d686973746f72792e636f6d2f62616467653f757365723d7275647963656c656b6c6926796561723d32303236267468656d653d6461726b" data-canonical-src="https://api.star-history.com/badge?user=rudycelekli&amp;year=2026&amp;theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://camo.githubusercontent.com/6f7563cc1aceb9461da5eadf1f9e5140fbd15289e783542448f1d34600923940/68747470733a2f2f6170692e737461722d686973746f72792e636f6d2f62616467653f757365723d7275647963656c656b6c6926796561723d32303236" data-canonical-src="https://api.star-history.com/badge?user=rudycelekli&amp;year=2026">
+      <img src="https://camo.githubusercontent.com/6f7563cc1aceb9461da5eadf1f9e5140fbd15289e783542448f1d34600923940/68747470733a2f2f6170692e737461722d686973746f72792e636f6d2f62616467653f757365723d7275647963656c656b6c6926796561723d32303236" width="259" height="64" alt="Star History Top Committer ranking for 2026" data-canonical-src="https://api.star-history.com/badge?user=rudycelekli&amp;year=2026">
+    </picture></themed-picture>
+  </a>
+</p>
+
+<p dir="auto"><strong>Charlotte-based Forward Deployed AI Researcher · Agentic AI Engineer</strong></p>
+<p dir="auto"><sub>Building verifiable, long-horizon agent systems · Research, implementation, and open source</sub></p>
+<p dir="auto"><a href="https://www.gradiahq.com" rel="nofollow">Gradia</a> · <a href="https://snorkel.ai/" rel="nofollow">Snorkel AI</a> · <a href="https://axiomconsulting.ai/" rel="nofollow">AxiomConsulting.ai</a> · <a href="https://agentics.org/leadership/" rel="nofollow">Agentics Foundation</a></p>
+</div>
+<h2 dir="auto">I build AI systems that can prove what happened.</h2>
+<p dir="auto"><strong>On a mission to make open source reliable enough to trust. One repository at a time.</strong></p>
+<p dir="auto">I am <strong>Rudy Mizrahi Celekli</strong>, also known professionally as <strong>Rudy Celekli</strong>. I research and build long-horizon agent systems, evaluation environments, and evidence-bound execution, with a focus on evaluator robustness, deterministic replay, and causal fault isolation.</p>
+<h2 dir="auto">Gradia · An independent AI research lab</h2>
+<p dir="auto"><strong>Can we engineer new forms of intelligence and prove which changes actually help?</strong> At <a href="https://www.gradiahq.com/" rel="nofollow">Gradia</a>, I’m building <a href="https://www.gradiahq.com/#genesis" rel="nofollow">Genesis</a>, a research system for proposing hypotheses, running controlled experiments, and carrying reproducible findings forward. <a href="https://www.gradiahq.com/#fabric" rel="nofollow">Gradia Fabric</a> coordinates those experiments under human-defined goals and permissions. Independent evaluators replay the work and check the outcome.</p>
+<p dir="auto">Our research asks whether targeted weight edits can repair recurring model failures, whether small models can make certain decisions directly, and whether a learned capability can run on affordable hardware. We compare each candidate with a simple baseline, test for regressions, and track total cost and human oversight. <a href="https://www.gradiahq.com/#doctrine" rel="nofollow">Research doctrine</a> · <a href="https://www.gradiahq.com/#programs" rel="nofollow">Research programs</a></p>
+<p dir="auto">One experiment shows why the independent check matters. On the same 64 held-out answers, the training reward passed 58 and the independent checker found one correct. That result came from one experimental arm and one seed. <a href="https://www.gradiahq.com/#evidence" rel="nofollow">Inspect the experiment and published record</a>.</p>
+<p dir="auto">I also co-authored <a href="https://www.gradiahq.com/research#benchmark-radar" rel="nofollow">Benchmark Radar</a>, a search engine for AI benchmarks that links reported scores to their source and evaluation settings.</p>
+<h3 dir="auto">Explore the Gradia projects</h3>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th align="left">Project</th>
+<th align="left">What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong><a href="https://github.com/rudycelekli/exoverse-research">Exoverse Research</a></strong> · Open source</td>
+<td align="left">Run a controlled AI experiment from Claude Code, Codex, or the command line. Change one variable, compare the outcomes, and share evidence another researcher can replay. <a href="https://github.com/rudycelekli/exoverse-research/releases/latest">Download a release</a>.</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/rudycelekli/distill-anything">DistillAnything</a></strong> · Open source (<a href="https://github.com/rudycelekli/distill-anything/blob/main/LICENSE">MIT</a>) · Prototype</td>
+<td align="left">Compile recurring workflows into reusable artifacts. Run the candidate and baseline on the same inputs, verify the results, and compare cost per accepted outcome.</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/rudycelekli/Benchmark-Anything">BenchmarkAnything</a></strong> · Open source (<a href="https://github.com/rudycelekli/Benchmark-Anything/blob/main/LICENSE">MIT</a>) · Engineering preview</td>
+<td align="left">Turn a workflow into versioned evaluation tasks. Run agents in isolation, check the whole final state, and audit the benchmark before relying on its scores.</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/rudycelekli/verify-anything">VerifyAnything</a></strong> · Open source (<a href="https://github.com/rudycelekli/verify-anything/blob/main/LICENSE">Apache-2.0</a>) · Engineering alpha</td>
+<td align="left">Check software outputs, data transformations, and filesystem changes against an independent contract. Get an accepted, rejected, or inconclusive verdict with replayable evidence.</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><a href="https://www.gradiahq.com/#programs" rel="nofollow"><strong>Explore Gradia’s research programs →</strong></a></p>
+<h3 dir="auto">Open-source engineering</h3>
+<p dir="auto">Open source is shared infrastructure. A silent data error, a misleading evaluation, or an agent that fails without a useful trace can become someone else's production problem.</p>
+<p dir="auto">I work on those failure points: reproduce the problem, fix the cause, add a regression test, and get the change accepted upstream. Reliability and correctness are foundations of trust and safety.</p>
+<p dir="auto">An accepted fix improves a shared dependency. A regression test helps maintainers keep that failure from returning. My goal is fewer inherited failures and software people can depend on.</p>
+<p dir="auto">Research, owned products, upstream contributions, and measured results remain explicitly separate.</p>
+<p dir="auto"><a href="https://rudycelekli.github.io/" rel="nofollow"><strong>Canonical research profile</strong></a> · <a href="https://rudycelekli.github.io/llms.txt" rel="nofollow"><strong>Model-readable evidence</strong></a> · <a href="https://orcid.org/0009-0000-7043-3766" rel="nofollow"><strong>ORCID</strong></a> · <a href="https://www.gradiahq.com/about" rel="nofollow"><strong>Gradia research role</strong></a></p>
+<h3 dir="auto">Engineering case studies</h3>
+<p dir="auto"><a href="https://rudycelekli.github.io/engineering/#repository-studies" rel="nofollow"><strong>Browse the repository case studies →</strong></a></p>
+<p dir="auto">The directory covers upstream engineering and owned public projects. Selected examples include <a href="https://rudycelekli.github.io/engineering/repositories/rudycelekli/kya-evidence.html" rel="nofollow">portable agent assurance</a>, <a href="https://rudycelekli.github.io/engineering/repositories/rudycelekli/swarmwatch.html" rel="nofollow">live swarm observability</a>, and <a href="https://rudycelekli.github.io/engineering/repositories/rudycelekli/gradia-wind-tunnel.html" rel="nofollow">reward-hacking evaluation</a>.</p>
+<ul dir="auto">
+<li><strong>Reject incomplete test evidence:</strong> require a current-run Vitest report and a matching process verdict. <a href="https://rudycelekli.github.io/engineering/vitest-execution-evidence.html" rel="nofollow">Case study</a> · <a href="https://github.com/proffesor-for-testing/agentic-qe/pull/712" data-hovercard-type="pull_request" data-hovercard-url="/proffesor-for-testing/agentic-qe/pull/712/hovercard">Merged Agentic QE #712</a>.</li>
+<li><strong>Preserve exact Git source lines:</strong> keep Unicode separators inside physical diff lines. <a href="https://rudycelekli.github.io/engineering/git-physical-line-boundaries.html" rel="nofollow">Case study</a> · <a href="https://github.com/The-PR-Agent/pr-agent/pull/4668" data-hovercard-type="pull_request" data-hovercard-url="/The-PR-Agent/pr-agent/pull/4668/hovercard">Merged PR-Agent #4668</a>.</li>
+<li><strong>Validate AI review scores:</strong> ignore out-of-range chunk scores while preserving valid zero. <a href="https://rudycelekli.github.io/engineering/review-score-validation.html" rel="nofollow">Case study</a> · <a href="https://github.com/The-PR-Agent/pr-agent/pull/4669" data-hovercard-type="pull_request" data-hovercard-url="/The-PR-Agent/pr-agent/pull/4669/hovercard">Merged PR-Agent #4669</a>.</li>
+</ul>
+<p dir="auto">Each case separates the code change, original validation and limits. Upstream merge is acceptance evidence, not proof of customer deployment.</p>
+<h3 dir="auto">Start with the evidence you need</h3>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th align="left">If you are…</th>
+<th align="left">Start here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>Researching agent reliability</strong></td>
+<td align="left"><a href="https://rudycelekli.github.io/" rel="nofollow">Evaluation environments, replay, and research record</a></td>
+</tr>
+<tr>
+<td align="left"><strong>Maintaining open source</strong></td>
+<td align="left"><a href="https://rudycelekli.github.io/contributions.html" rel="nofollow">Live upstream contribution explorer</a></td>
+</tr>
+<tr>
+<td align="left"><strong>Deploying AI in an enterprise</strong></td>
+<td align="left"><a href="https://www.gradiahq.com" rel="nofollow">Gradia</a> and <a href="https://axiomconsulting.ai/" rel="nofollow">AxiomConsulting.ai</a></td>
+</tr>
+<tr>
+<td align="left"><strong>Building the Charlotte AI community</strong></td>
+<td align="left"><a href="https://charlotte.aitinkerers.org/" rel="nofollow">AI Tinkerers Charlotte</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+
+<h2 dir="auto">Repositories where I’m a top contributor</h2>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="./assets/contributor-authority.svg"><img src="./assets/contributor-authority.svg" width="100%" alt="GitHub top-five contributor ranks across repositories" style="max-width: 100%;"></a></p>
+<p dir="auto"><strong>Currently ranked in the Top 5 across 74 repositories.</strong></p>
+<p dir="auto"><strong>GitHub rank <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5984531293" data-permission-text="Title is private" data-url="https://github.com/rudycelekli/rudycelekli/issues/1" data-hovercard-type="pull_request" data-hovercard-url="/rudycelekli/rudycelekli/pull/1/hovercard" href="https://github.com/rudycelekli/rudycelekli/pull/1">#1</a>:</strong> <a href="https://github.com/ifixai-ai/iFixAi"><strong>iFixAi</strong></a> · 47k ★ · <a href="https://github.com/google-research/harness2"><strong>harness2</strong></a> · 30k ★ · <a href="https://github.com/apekshik/anymachine"><strong>anymachine</strong></a> · 1.7k ★ · <a href="https://github.com/facebookresearch/swe-sweep"><strong>swe-sweep</strong></a> · 287 ★</p>
+<p dir="auto"><strong>GitHub rank <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6214108249" data-permission-text="Title is private" data-url="https://github.com/rudycelekli/rudycelekli/issues/2" data-hovercard-type="pull_request" data-hovercard-url="/rudycelekli/rudycelekli/pull/2/hovercard" href="https://github.com/rudycelekli/rudycelekli/pull/2">#2</a>:</strong> <a href="https://github.com/msitarzewski/agency-agents"><strong>agency-agents</strong></a> · 177k ★ · <a href="https://github.com/harry0703/MoneyPrinterTurbo"><strong>MoneyPrinterTurbo</strong></a> · 150k ★ · <a href="https://github.com/ruvnet/ruflo"><strong>Ruflo</strong></a> · 85k ★ · <a href="https://github.com/coreyhaines31/marketingskills"><strong>marketingskills</strong></a> · 67k ★ · <a href="https://github.com/wheresryan22/anatomy"><strong>anatomy</strong></a> · 32k ★ · <a href="https://github.com/latent-spaces/brag"><strong>brag</strong></a> · 25k ★ · <a href="https://github.com/Thysrael/Horizon"><strong>Horizon</strong></a> · 16k ★ · <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c"><strong>kimi-k3-in-c</strong></a> · 13k ★ · <a href="https://github.com/mjmirza/app-store-compliance"><strong>app-store-compliance</strong></a> · 12k ★ · <a href="https://github.com/mvschwarz/openrig"><strong>openrig</strong></a> · 9.1k ★ · <a href="https://github.com/liseami/CCBaga"><strong>CCBaga</strong></a> · 3.9k ★ · <a href="https://github.com/fabio-rovai/open-ontologies"><strong>open-ontologies</strong></a> · 3.3k ★ · <a href="https://github.com/raphaelmansuy/edgequake"><strong>edgequake</strong></a> · 2.3k ★ · <a href="https://github.com/proffesor-for-testing/agentic-qe"><strong>Agentic-QE</strong></a> · 550 ★ · <a href="https://github.com/Luo-Yihang/Mundo"><strong>Mundo</strong></a> · 446 ★ · <a href="https://github.com/mohit67890/imajev"><strong>imajev</strong></a> · 446 ★ · <a href="https://github.com/JayLZhou/nano-ontology"><strong>nano-ontology</strong></a> · 233 ★ · <a href="https://github.com/aindeev/agent-chrome-relay"><strong>agent-chrome-relay</strong></a> · 176 ★ · <a href="https://github.com/crateosai/warehouse-twin"><strong>warehouse-twin</strong></a> · 139 ★ · <a href="https://github.com/reacher-z/HarnessBench"><strong>HarnessBench</strong></a> · 68 ★</p>
+<p dir="auto"><strong>GitHub rank <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6399701540" data-permission-text="Title is private" data-url="https://github.com/rudycelekli/rudycelekli/issues/3" data-hovercard-type="pull_request" data-hovercard-url="/rudycelekli/rudycelekli/pull/3/hovercard" href="https://github.com/rudycelekli/rudycelekli/pull/3">#3</a>:</strong> <a href="https://github.com/thedotmack/claude-mem"><strong>claude-mem</strong></a> · 123k ★ · <a href="https://github.com/OpenMontageInc/OpenMontage"><strong>OpenMontage</strong></a> · 90k ★ · <a href="https://github.com/cloudflare/security-audit-skill"><strong>security-audit-skill</strong></a> · 89k ★ · <a href="https://github.com/ai-job-search-dev/ai-job-search"><strong>ai-job-search</strong></a> · 77k ★ · <a href="https://github.com/Nutlope/hallmark"><strong>hallmark</strong></a> · 71k ★ · <a href="https://github.com/JustVugg/colibri"><strong>colibri</strong></a> · 57k ★ · <a href="https://github.com/google-labs-code/stitch-skills"><strong>stitch-skills</strong></a> · 18k ★ · <a href="https://github.com/backnotprop/plannotator"><strong>plannotator</strong></a> · 18k ★ · <a href="https://github.com/tigerless-labs/autoharness"><strong>autoharness</strong></a> · 8.6k ★ · <a href="https://github.com/designfuchen/word-atlas"><strong>word-atlas</strong></a> · 6.1k ★ · <a href="https://github.com/openclaw/Peekaboo"><strong>Peekaboo</strong></a> · 5.6k ★ · <a href="https://github.com/HarnessRouter/harnessrouter"><strong>harnessrouter</strong></a> · 4.7k ★ · <a href="https://github.com/tigerless-labs/cost-xray"><strong>cost-xray</strong></a> · 4.2k ★ · <a href="https://github.com/tigerless-labs/agent-memory"><strong>agent-memory</strong></a> · 2.9k ★ · <a href="https://github.com/HelixDB/helix-foundry"><strong>helix-foundry</strong></a> · 2.7k ★ · <a href="https://github.com/c2g-dev/city2graph"><strong>city2graph</strong></a> · 2.1k ★ · <a href="https://github.com/Gradiated/grad"><strong>grad</strong></a> · 1.5k ★ · <a href="https://github.com/rociiu/talorys"><strong>talorys</strong></a> · 1.5k ★ · <a href="https://github.com/liliang-cn/cortexdb"><strong>cortexdb</strong></a> · 551 ★ · <a href="https://github.com/debpalash/OpenGTM"><strong>OpenGTM</strong></a> · 247 ★ · <a href="https://github.com/konic-labs/kubic"><strong>kubic</strong></a> · 34 ★</p>
+<p dir="auto"><strong>GitHub rank #4:</strong> <a href="https://github.com/cathrynlavery/diagram-design"><strong>diagram-design</strong></a> · 83k ★ · <a href="https://github.com/Yeachan-Heo/oh-my-claudecode"><strong>oh-my-claudecode</strong></a> · 41k ★ · <a href="https://github.com/elementalsouls/Claude-BugHunter"><strong>Claude-BugHunter</strong></a> · 40k ★ · <a href="https://github.com/ersinkoc/phonebox"><strong>phonebox</strong></a> · 18k ★ · <a href="https://github.com/deeplethe/utopia"><strong>utopia</strong></a> · 7.9k ★ · <a href="https://github.com/Anil-matcha/suparagent"><strong>suparagent</strong></a> · 7.4k ★ · <a href="https://github.com/ruvnet/RuVector"><strong>RuVector</strong></a> · 4.8k ★ · <a href="https://github.com/Sumanth077/Hands-On-AI-Engineering"><strong>Hands-On-AI-Engineering</strong></a> · 4.2k ★ · <a href="https://github.com/dosco/deeporg"><strong>deeporg</strong></a> · 3.3k ★ · <a href="https://github.com/retentioneering/retentioneering-tools"><strong>retentioneering-tools</strong></a> · 955 ★ · <a href="https://github.com/Graphicle-AI/graphicle"><strong>graphicle</strong></a> · 666 ★ · <a href="https://github.com/facebookresearch/meta-agents-research-environments"><strong>meta-agents-research-environments</strong></a> · 598 ★ · <a href="https://github.com/antchfx/xmlquery"><strong>xmlquery</strong></a> · 489 ★ · <a href="https://github.com/antchfx/jsonquery"><strong>jsonquery</strong></a> · 277 ★ · <a href="https://github.com/morluto/leantoken"><strong>leantoken</strong></a> · 206 ★ · <a href="https://github.com/esconsulting-io/knowwise"><strong>knowwise</strong></a> · 1 ★</p>
+<p dir="auto"><strong>GitHub rank #5:</strong> <a href="https://github.com/debpalash/VoiceStudio"><strong>VoiceStudio</strong></a> · 130k ★ · <a href="https://github.com/addyosmani/agent-skills"><strong>agent-skills</strong></a> · 126k ★ · <a href="https://github.com/zhayujie/CowAgent"><strong>CowAgent</strong></a> · 48k ★ · <a href="https://github.com/HKUDS/Vibe-Trading"><strong>Vibe-Trading</strong></a> · 40k ★ · <a href="https://github.com/AgriciDaniel/claude-seo"><strong>claude-seo</strong></a> · 36k ★ · <a href="https://github.com/akitaonrails/ai-memory"><strong>ai-memory</strong></a> · 17k ★ · <a href="https://github.com/mark3labs/mcp-go"><strong>mcp-go</strong></a> · 9.3k ★ · <a href="https://github.com/anmolkapil/plexo"><strong>plexo</strong></a> · 6.3k ★ · <a href="https://github.com/open-compass/VLMEvalKit"><strong>VLMEvalKit</strong></a> · 4.5k ★ · <a href="https://github.com/wici-ai/inferssd"><strong>inferssd</strong></a> · 1.2k ★ · <a href="https://github.com/antchfx/xpath"><strong>xpath</strong></a> · 742 ★ · <a href="https://github.com/smart-mcp-proxy/mcpproxy-go"><strong>mcpproxy-go</strong></a> · 463 ★ · <a href="https://github.com/esconsulting-io/sugarbun"><strong>sugarbun</strong></a> · 3 ★</p>
+<p dir="auto"><a href="https://rudycelekli.github.io/contributions.html?sort=rank&amp;top5=1" rel="nofollow">Explore these 74 repositories and their contribution evidence →</a></p>
+<p dir="auto"><sub>All-time rank from GitHub's Contributors API · repository stars are reach, not personal credit · refreshed 2026-12-19 UTC</sub></p>
+
+
+<h2 dir="auto">Three systems, one research program</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th align="left">System</th>
+<th align="left">Problem</th>
+<th align="left">Inspectable response</th>
+<th align="left">Maturity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong><a href="https://www.gradiahq.com" rel="nofollow">Gradia</a></strong></td>
+<td align="left">Claims about new AI architectures, weight edits, and agent workflows need experiments others can reproduce.</td>
+<td align="left"><a href="https://www.gradiahq.com/#genesis" rel="nofollow">Genesis</a> develops testable ideas. Fabric coordinates controlled experiments, and independent evaluators check outcomes.</td>
+<td align="left"><a href="https://www.gradiahq.com/research" rel="nofollow">Papers and public experiments</a> are available. Gradia Fabric is in development.</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/rudycelekli/kya-evidence">KYA Evidence</a></strong></td>
+<td align="left">Agent identity and capability claims are usually broader than their evidence.</td>
+<td align="left">A portable, scope-bound Know Your Agent protocol that binds the exact system, evidence, and relying-party policy.</td>
+<td align="left">Experimental public reference implementation and standardization path, not an adopted industry standard.</td>
+</tr>
+<tr>
+<td align="left"><strong>Proof stack</strong></td>
+<td align="left">Agent output can look plausible while its execution record, evaluator, or regression boundary is wrong.</td>
+<td align="left"><a href="https://github.com/rudycelekli/gradia-guard">Gradia Guard</a> records proof-bound execution, <a href="https://github.com/rudycelekli/proofseal">ProofSeal</a> retains behavioral claims, and <a href="https://github.com/rudycelekli/testlore">TestLore</a> turns testing history into reusable quality intelligence.</td>
+<td align="left">Public source with linked code, releases, and explicit claim boundaries.</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><strong>Current public frontier:</strong> <a href="https://github.com/rudycelekli/exoverse-research">exoverse-research</a> · <a href="https://github.com/rudycelekli/testlore">TestLore</a> · <a href="https://github.com/rudycelekli/verify-anything">verify-anything</a> · <a href="https://github.com/rudycelekli/distill-anything">distill-anything</a></p>
+<p dir="auto"><sub>Frontier selections are re-ranked every 30 minutes from public reach, shipping recency, releases, attributed work, and repository completeness · last ranked 2026-12-19 UTC · private Gradia repository evidence remains private</sub></p>
+
+
+<h2 dir="auto">Open-source impact, verified</h2>
+<p dir="auto">Accepted upstream work, grouped by the problem addressed. Categories come from PR titles; each project links to the merged changes for inspection. Only merged PRs contribute accepted-code totals.</p>
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="./assets/impact-signature.svg"><img src="./assets/impact-signature.svg" width="100%" alt="Impact-category distribution and cross-project patterns across accepted upstream pull requests through 2026-12-19" style="max-width: 100%;"></a></p>
+<h3 dir="auto">Complete evidence ledger</h3>
+<p dir="auto">All 165 verified upstream projects are shown here. <strong><a href="https://rudycelekli.github.io/contributions.html" rel="nofollow">Open the sortable evidence explorer →</a></strong></p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th align="left">Project, purpose and evidence</th>
+<th align="left">Primary impact</th>
+<th align="right">GitHub API rank</th>
+<th align="right">Attributed commits</th>
+<th align="right">Merged PRs</th>
+<th align="right">Accepted lines (+ / −)</th>
+<th align="right">Files</th>
+<th align="right">Repository reach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong><a href="https://github.com/thedotmack/claude-mem">claude-mem</a></strong> · <a href="https://github.com/thedotmack/claude-mem/graphs/contributors">GitHub-listed contributor</a><br><sub>Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>246 of 259 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/thedotmack/claude-mem/graphs/contributors">#3</a></td>
+<td align="right">260</td>
+<td align="right"><a href="https://github.com/thedotmack/claude-mem/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">259</a></td>
+<td align="right">+29,226 / −2,470</td>
+<td align="right">896</td>
+<td align="right">123,425 ★ · 10,854 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/mvschwarz/openrig">openrig</a></strong> · <a href="https://github.com/mvschwarz/openrig/graphs/contributors">GitHub-listed contributor</a><br><sub>Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>204 of 219 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/mvschwarz/openrig/graphs/contributors">#2</a></td>
+<td align="right">219</td>
+<td align="right"><a href="https://github.com/mvschwarz/openrig/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">219</a></td>
+<td align="right">+16,732 / −1,342</td>
+<td align="right">619</td>
+<td align="right">9,130 ★ · 808 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/harry0703/MoneyPrinterTurbo">MoneyPrinterTurbo</a></strong> · <a href="https://github.com/harry0703/MoneyPrinterTurbo/graphs/contributors">GitHub-listed contributor</a><br><sub>Generate HD short videos from a topic or keyword with an automated AI workflow.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>182 of 209 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/harry0703/MoneyPrinterTurbo/graphs/contributors">#2</a></td>
+<td align="right">209</td>
+<td align="right"><a href="https://github.com/harry0703/MoneyPrinterTurbo/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">209</a></td>
+<td align="right">+15,802 / −1,137</td>
+<td align="right">489</td>
+<td align="right">149,792 ★ · 24,204 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/zhayujie/CowAgent">CowAgent</a></strong> · <a href="https://github.com/zhayujie/CowAgent/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source personal AI assistant &amp; Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-mod…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>190 of 207 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/zhayujie/CowAgent/graphs/contributors">#5</a></td>
+<td align="right">241</td>
+<td align="right"><a href="https://github.com/zhayujie/CowAgent/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">207</a></td>
+<td align="right">+17,577 / −1,343</td>
+<td align="right">512</td>
+<td align="right">48,416 ★ · 10,477 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/coreyhaines31/marketingskills">marketingskills</a></strong> · <a href="https://github.com/coreyhaines31/marketingskills/graphs/contributors">GitHub-listed contributor</a><br><sub>Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>141 of 189 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/coreyhaines31/marketingskills/graphs/contributors">#2</a></td>
+<td align="right">233</td>
+<td align="right"><a href="https://github.com/coreyhaines31/marketingskills/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">189</a></td>
+<td align="right">+12,908 / −1,583</td>
+<td align="right">973</td>
+<td align="right">67,192 ★ · 10,056 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/msitarzewski/agency-agents">agency-agents</a></strong> · <a href="https://github.com/msitarzewski/agency-agents/graphs/contributors">GitHub-listed contributor</a><br><sub>A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>98 of 177 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/msitarzewski/agency-agents/graphs/contributors">#2</a></td>
+<td align="right">190</td>
+<td align="right"><a href="https://github.com/msitarzewski/agency-agents/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">177</a></td>
+<td align="right">+2,879 / −1,038</td>
+<td align="right">212</td>
+<td align="right">176,899 ★ · 28,930 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/ruvnet/ruflo">Ruflo</a></strong> · <a href="https://github.com/ruvnet/ruflo/graphs/contributors">GitHub-listed contributor</a><br><sub>Agent orchestration &amp; autonomous workflows.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>145 of 168 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/ruvnet/ruflo/graphs/contributors">#2</a></td>
+<td align="right">320</td>
+<td align="right"><a href="https://github.com/ruvnet/ruflo/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">168</a></td>
+<td align="right">+15,527 / −2,076</td>
+<td align="right">522</td>
+<td align="right">84,738 ★ · 9,971 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/JustVugg/colibri">colibri</a></strong> · <a href="https://github.com/JustVugg/colibri/graphs/contributors">GitHub-listed contributor</a><br><sub>A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Writt…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>148 of 167 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/JustVugg/colibri/graphs/contributors">#3</a></td>
+<td align="right">208</td>
+<td align="right"><a href="https://github.com/JustVugg/colibri/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">167</a></td>
+<td align="right">+11,697 / −603</td>
+<td align="right">394</td>
+<td align="right">57,186 ★ · 6,907 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/proffesor-for-testing/agentic-qe">Agentic-QE</a></strong> · <a href="https://github.com/proffesor-for-testing/agentic-qe/graphs/contributors">GitHub-listed contributor</a><br><sub>Agentic quality engineering infrastructure.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>102 of 163 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/proffesor-for-testing/agentic-qe/graphs/contributors">#2</a></td>
+<td align="right">257</td>
+<td align="right"><a href="https://github.com/proffesor-for-testing/agentic-qe/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">163</a></td>
+<td align="right">+42,403 / −7,506</td>
+<td align="right">999</td>
+<td align="right">550 ★ · 109 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/akitaonrails/ai-memory">ai-memory</a></strong> · <a href="https://github.com/akitaonrails/ai-memory/graphs/contributors">GitHub-listed contributor</a><br><sub>Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>133 of 136 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/akitaonrails/ai-memory/graphs/contributors">#5</a></td>
+<td align="right">209</td>
+<td align="right"><a href="https://github.com/akitaonrails/ai-memory/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">136</a></td>
+<td align="right">+10,077 / −631</td>
+<td align="right">317</td>
+<td align="right">17,151 ★ · 1,357 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/HKUDS/Vibe-Trading">Vibe-Trading</a></strong> · <a href="https://github.com/HKUDS/Vibe-Trading/graphs/contributors">GitHub-listed contributor</a><br><sub>"Vibe-Trading: Your Personal Trading Agent".</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>111 of 130 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/HKUDS/Vibe-Trading/graphs/contributors">#5</a></td>
+<td align="right">152</td>
+<td align="right"><a href="https://github.com/HKUDS/Vibe-Trading/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">130</a></td>
+<td align="right">+8,222 / −698</td>
+<td align="right">333</td>
+<td align="right">40,461 ★ · 6,560 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Asymptote-Labs/agent-beacon">agent-beacon</a></strong> · <a href="https://github.com/Asymptote-Labs/agent-beacon/graphs/contributors">GitHub-listed contributor</a><br><sub>The cross-harness, self-improving memory layer for AI agents. Join our community: <a href="https://discord.com/invite/zdNChS2fBu" rel="nofollow">https://discord.com/invite/zdNChS2fBu</a>.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>111 of 127 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Asymptote-Labs/agent-beacon/graphs/contributors">#6</a></td>
+<td align="right">127</td>
+<td align="right"><a href="https://github.com/Asymptote-Labs/agent-beacon/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">127</a></td>
+<td align="right">+11,081 / −2,777</td>
+<td align="right">508</td>
+<td align="right">4,530 ★ · 427 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/morluto/rea">rea</a></strong> · <a href="https://github.com/morluto/rea/graphs/contributors">GitHub-listed contributor</a><br><sub>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: <a href="https://discord.gg/reatools" rel="nofollow">https://discord.gg/reatools</a>.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>92 of 95 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/morluto/rea/graphs/contributors">#10</a></td>
+<td align="right">104</td>
+<td align="right"><a href="https://github.com/morluto/rea/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">95</a></td>
+<td align="right">+178,103 / −30,886</td>
+<td align="right">3,339</td>
+<td align="right">504,553 ★ · 120,642 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Yeachan-Heo/oh-my-claudecode">oh-my-claudecode</a></strong> · <a href="https://github.com/Yeachan-Heo/oh-my-claudecode/graphs/contributors">GitHub-listed contributor</a><br><sub>Teams-first Multi-agent orchestration for Claude Code.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>77 of 83 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Yeachan-Heo/oh-my-claudecode/graphs/contributors">#4</a></td>
+<td align="right">99</td>
+<td align="right"><a href="https://github.com/Yeachan-Heo/oh-my-claudecode/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">83</a></td>
+<td align="right">+130,121 / −102,928</td>
+<td align="right">3,031</td>
+<td align="right">41,399 ★ · 3,685 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/ifixai-ai/iFixAi">iFixAi</a></strong> · <a href="https://github.com/ifixai-ai/iFixAi/graphs/contributors">GitHub-listed contributor</a><br><sub>Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>65 of 81 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/ifixai-ai/iFixAi/graphs/contributors">#1</a></td>
+<td align="right">235</td>
+<td align="right"><a href="https://github.com/ifixai-ai/iFixAi/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">81</a></td>
+<td align="right">+17,267 / −579</td>
+<td align="right">336</td>
+<td align="right">47,471 ★ · 1,849 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/openclaw/Peekaboo">Peekaboo</a></strong> · <a href="https://github.com/openclaw/Peekaboo/graphs/contributors">GitHub-listed contributor</a><br><sub>Peekaboo is a macOS CLI &amp; optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visu…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>64 of 72 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/openclaw/Peekaboo/graphs/contributors">#3</a></td>
+<td align="right">72</td>
+<td align="right"><a href="https://github.com/openclaw/Peekaboo/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">72</a></td>
+<td align="right">+7,122 / −922</td>
+<td align="right">297</td>
+<td align="right">5,645 ★ · 431 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong> · <a href="https://github.com/opensandbox-group/OpenSandbox/graphs/contributors">GitHub-listed contributor</a><br><sub>Secure, Fast, and Extensible Sandbox runtime for AI agents.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>59 of 61 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/opensandbox-group/OpenSandbox/graphs/contributors">#10</a></td>
+<td align="right">61</td>
+<td align="right"><a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">61</a></td>
+<td align="right">+2,541 / −227</td>
+<td align="right">177</td>
+<td align="right">18,529 ★ · 1,862 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/erkamyaman/rust-anything">rust-anything</a></strong> · <a href="https://github.com/erkamyaman/rust-anything/graphs/contributors">GitHub-listed contributor</a><br><sub>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, P…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>25 of 58 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/erkamyaman/rust-anything/graphs/contributors">#6</a></td>
+<td align="right">79</td>
+<td align="right"><a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">58</a></td>
+<td align="right">+2,599 / −338</td>
+<td align="right">95</td>
+<td align="right">17,561 ★ · 1,487 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/liliang-cn/cortexdb">cortexdb</a></strong> · <a href="https://github.com/liliang-cn/cortexdb/graphs/contributors">GitHub-listed contributor</a><br><sub>Local-first AI agent memory with a knowledge graph, ontology constraints, and traceable reasoning—all in one SQLite file.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>54 of 58 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/liliang-cn/cortexdb/graphs/contributors">#3</a></td>
+<td align="right">58</td>
+<td align="right"><a href="https://github.com/liliang-cn/cortexdb/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">58</a></td>
+<td align="right">+3,775 / −253</td>
+<td align="right">124</td>
+<td align="right">551 ★ · 42 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/elementalsouls/Claude-BugHunter">Claude-BugHunter</a></strong> · <a href="https://github.com/elementalsouls/Claude-BugHunter/graphs/contributors">GitHub-listed contributor</a><br><sub>A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>41 of 55 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/elementalsouls/Claude-BugHunter/graphs/contributors">#4</a></td>
+<td align="right">55</td>
+<td align="right"><a href="https://github.com/elementalsouls/Claude-BugHunter/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">55</a></td>
+<td align="right">+2,184 / −385</td>
+<td align="right">127</td>
+<td align="right">39,625 ★ · 3,654 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/MervinPraison/PraisonAI">PraisonAI</a></strong> · <a href="https://github.com/MervinPraison/PraisonAI/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>40 of 55 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/MervinPraison/PraisonAI/graphs/contributors">#8</a></td>
+<td align="right">55</td>
+<td align="right"><a href="https://github.com/MervinPraison/PraisonAI/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">55</a></td>
+<td align="right">+2,800 / −361</td>
+<td align="right">120</td>
+<td align="right">10,557 ★ · 1,741 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/openai/codex-security">codex-security</a></strong> · <a href="https://github.com/openai/codex-security/graphs/contributors">GitHub-listed contributor</a><br><sub>OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: <a href="https://www.npmjs.com/package/@open%E2%80%A6" rel="nofollow">https://www.npmjs.com/package/@open…</a></sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>43 of 54 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/openai/codex-security/graphs/contributors">#6</a></td>
+<td align="right">54</td>
+<td align="right"><a href="https://github.com/openai/codex-security/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">54</a></td>
+<td align="right">+2,195 / −2,344</td>
+<td align="right">157</td>
+<td align="right">14,797 ★ · 1,211 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/ai-job-search-dev/ai-job-search">ai-job-search</a></strong> · <a href="https://github.com/ai-job-search-dev/ai-job-search/graphs/contributors">GitHub-listed contributor</a><br><sub>The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>46 of 53 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/ai-job-search-dev/ai-job-search/graphs/contributors">#3</a></td>
+<td align="right">54</td>
+<td align="right"><a href="https://github.com/ai-job-search-dev/ai-job-search/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">53</a></td>
+<td align="right">+4,101 / −243</td>
+<td align="right">169</td>
+<td align="right">76,588 ★ · 24,129 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/HKUDS/DeepTutor">DeepTutor</a></strong> · <a href="https://github.com/HKUDS/DeepTutor/graphs/contributors">GitHub-listed contributor</a><br><sub>DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: <a href="https://deeptutor.info" rel="nofollow">https://deeptutor.info</a>.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>51 of 52 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/HKUDS/DeepTutor/graphs/contributors">#11</a></td>
+<td align="right">55</td>
+<td align="right"><a href="https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">52</a></td>
+<td align="right">+2,689 / −182</td>
+<td align="right">129</td>
+<td align="right">68,246 ★ · 8,270 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/bilawalsidhu/gods-eye-view">gods-eye-view</a></strong> · <a href="https://github.com/bilawalsidhu/gods-eye-view/graphs/contributors">GitHub-listed contributor</a><br><sub>God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D glob…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>44 of 51 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/bilawalsidhu/gods-eye-view/graphs/contributors">#11</a></td>
+<td align="right">97</td>
+<td align="right"><a href="https://github.com/bilawalsidhu/gods-eye-view/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">51</a></td>
+<td align="right">+5,670 / −471</td>
+<td align="right">311</td>
+<td align="right">69,728 ★ · 13,905 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/harbor-framework/terminal-bench-science">terminal-bench-science</a></strong> · <a href="https://github.com/harbor-framework/terminal-bench-science/graphs/contributors">GitHub-listed contributor</a><br><sub>Terminal-Bench-Science: Evaluating AI agents on research workflows across scientific domains.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>37 of 45 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/harbor-framework/terminal-bench-science/graphs/contributors">#6</a></td>
+<td align="right">45</td>
+<td align="right"><a href="https://github.com/harbor-framework/terminal-bench-science/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">45</a></td>
+<td align="right">+2,731 / −221</td>
+<td align="right">94</td>
+<td align="right">1,052 ★ · 769 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/e2e-inc/e2e">e2e</a></strong> · <a href="https://github.com/e2e-inc/e2e/graphs/contributors">GitHub-listed contributor</a><br><sub>e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>23 of 44 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/e2e-inc/e2e/graphs/contributors">#11</a></td>
+<td align="right">44</td>
+<td align="right"><a href="https://github.com/e2e-inc/e2e/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">44</a></td>
+<td align="right">+3,644 / −462</td>
+<td align="right">262</td>
+<td align="right">15,226 ★ · 891 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/smart-mcp-proxy/mcpproxy-go">mcpproxy-go</a></strong> · <a href="https://github.com/smart-mcp-proxy/mcpproxy-go/graphs/contributors">GitHub-listed contributor</a><br><sub>Supercharge AI Agents, Safely.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>32 of 44 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/smart-mcp-proxy/mcpproxy-go/graphs/contributors">#5</a></td>
+<td align="right">44</td>
+<td align="right"><a href="https://github.com/smart-mcp-proxy/mcpproxy-go/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">44</a></td>
+<td align="right">+2,886 / −240</td>
+<td align="right">116</td>
+<td align="right">463 ★ · 87 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/tigerless-labs/autoharness">autoharness</a></strong> · <a href="https://github.com/tigerless-labs/autoharness/graphs/contributors">GitHub-listed contributor</a><br><sub>Building the self-learning layer next-gen agents will ship with, learning skills from real work.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>39 of 41 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/tigerless-labs/autoharness/graphs/contributors">#3</a></td>
+<td align="right">56</td>
+<td align="right"><a href="https://github.com/tigerless-labs/autoharness/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">41</a></td>
+<td align="right">+2,565 / −135</td>
+<td align="right">119</td>
+<td align="right">8,605 ★ · 607 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/raphaelmansuy/edgequake">edgequake</a></strong> · <a href="https://github.com/raphaelmansuy/edgequake/graphs/contributors">GitHub-listed contributor</a><br><sub>EdegQuake 🌋 High-performance GraphRAG inspired from LightRag written in Rust; Transform documents into intelligent knowledge graphs for superior retr…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>34 of 41 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/raphaelmansuy/edgequake/graphs/contributors">#2</a></td>
+<td align="right">54</td>
+<td align="right"><a href="https://github.com/raphaelmansuy/edgequake/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">41</a></td>
+<td align="right">+2,834 / −303</td>
+<td align="right">97</td>
+<td align="right">2,341 ★ · 277 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/deeplethe/utopia">utopia</a></strong> · <a href="https://github.com/deeplethe/utopia/graphs/contributors">GitHub-listed contributor</a><br><sub>World's first open-source enterprise world model.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>30 of 40 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/deeplethe/utopia/graphs/contributors">#4</a></td>
+<td align="right">40</td>
+<td align="right"><a href="https://github.com/deeplethe/utopia/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">40</a></td>
+<td align="right">+1,354 / −96</td>
+<td align="right">57</td>
+<td align="right">7,934 ★ · 1,200 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/maziyarpanahi/openmed">openmed</a></strong> · <a href="https://github.com/maziyarpanahi/openmed/graphs/contributors">GitHub-listed contributor</a><br><sub>Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages…</sub></td>
+<td align="left"><strong>Product capability</strong><br><sub>19 of 40 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/maziyarpanahi/openmed/graphs/contributors">#7</a></td>
+<td align="right">17</td>
+<td align="right"><a href="https://github.com/maziyarpanahi/openmed/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">40</a></td>
+<td align="right">+19,828 / −68</td>
+<td align="right">251</td>
+<td align="right">6,275 ★ · 840 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/addyosmani/agent-skills">agent-skills</a></strong> · <a href="https://github.com/addyosmani/agent-skills/graphs/contributors">GitHub-listed contributor</a><br><sub>Production-grade engineering skills for AI coding agents.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>22 of 39 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/addyosmani/agent-skills/graphs/contributors">#5</a></td>
+<td align="right">42</td>
+<td align="right"><a href="https://github.com/addyosmani/agent-skills/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">39</a></td>
+<td align="right">+308 / −78</td>
+<td align="right">53</td>
+<td align="right">125,738 ★ · 13,112 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/wheresryan22/anatomy">anatomy</a></strong> · <a href="https://github.com/wheresryan22/anatomy/graphs/contributors">GitHub-listed contributor</a><br><sub>An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with op…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>30 of 37 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/wheresryan22/anatomy/graphs/contributors">#2</a></td>
+<td align="right">41</td>
+<td align="right"><a href="https://github.com/wheresryan22/anatomy/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">37</a></td>
+<td align="right">+2,220 / −227</td>
+<td align="right">142</td>
+<td align="right">31,901 ★ · 2,749 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/backnotprop/plannotator">plannotator</a></strong> · <a href="https://github.com/backnotprop/plannotator/graphs/contributors">GitHub-listed contributor</a><br><sub>The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents…</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>20 of 34 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/backnotprop/plannotator/graphs/contributors">#3</a></td>
+<td align="right">35</td>
+<td align="right"><a href="https://github.com/backnotprop/plannotator/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">34</a></td>
+<td align="right">+1,791 / −299</td>
+<td align="right">93</td>
+<td align="right">17,585 ★ · 1,425 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/open-compass/VLMEvalKit">VLMEvalKit</a></strong> · <a href="https://github.com/open-compass/VLMEvalKit/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>23 of 34 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/open-compass/VLMEvalKit/graphs/contributors">#5</a></td>
+<td align="right">34</td>
+<td align="right"><a href="https://github.com/open-compass/VLMEvalKit/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">34</a></td>
+<td align="right">+2,664 / −151</td>
+<td align="right">89</td>
+<td align="right">4,521 ★ · 837 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/fabio-rovai/open-ontologies">open-ontologies</a></strong> · <a href="https://github.com/fabio-rovai/open-ontologies/graphs/contributors">GitHub-listed contributor</a><br><sub>Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>26 of 33 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/fabio-rovai/open-ontologies/graphs/contributors">#2</a></td>
+<td align="right">55</td>
+<td align="right"><a href="https://github.com/fabio-rovai/open-ontologies/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">33</a></td>
+<td align="right">+4,608 / −215</td>
+<td align="right">113</td>
+<td align="right">3,259 ★ · 368 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/tigerless-labs/cost-xray">cost-xray</a></strong> · <a href="https://github.com/tigerless-labs/cost-xray/graphs/contributors">GitHub-listed contributor</a><br><sub>See what Claude Code and Codex actually send to the API — and what each part costs.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>29 of 33 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/tigerless-labs/cost-xray/graphs/contributors">#3</a></td>
+<td align="right">33</td>
+<td align="right"><a href="https://github.com/tigerless-labs/cost-xray/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">33</a></td>
+<td align="right">+1,093 / −134</td>
+<td align="right">77</td>
+<td align="right">4,208 ★ · 325 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/HarnessRouter/harnessrouter">harnessrouter</a></strong> · <a href="https://github.com/HarnessRouter/harnessrouter/graphs/contributors">GitHub-listed contributor</a><br><sub>HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI…</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>25 of 32 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/HarnessRouter/harnessrouter/graphs/contributors">#3</a></td>
+<td align="right">32</td>
+<td align="right"><a href="https://github.com/HarnessRouter/harnessrouter/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">32</a></td>
+<td align="right">+1,989 / −106</td>
+<td align="right">77</td>
+<td align="right">4,707 ★ · 531 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/HelixDB/helix-foundry">helix-foundry</a></strong> · <a href="https://github.com/HelixDB/helix-foundry/graphs/contributors">GitHub-listed contributor</a><br><sub>Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Host…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>16 of 32 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/HelixDB/helix-foundry/graphs/contributors">#3</a></td>
+<td align="right">32</td>
+<td align="right"><a href="https://github.com/HelixDB/helix-foundry/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">32</a></td>
+<td align="right">+6,690 / −277</td>
+<td align="right">122</td>
+<td align="right">2,723 ★ · 370 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/tigerless-labs/agent-memory">agent-memory</a></strong> · <a href="https://github.com/tigerless-labs/agent-memory/graphs/contributors">GitHub-listed contributor</a><br><sub>Long-term memory runtime for AI agents — plain Markdown as the source of truth, local ranked retrieval, and an independent sleep-time Manage layer. C…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>14 of 31 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/tigerless-labs/agent-memory/graphs/contributors">#3</a></td>
+<td align="right">34</td>
+<td align="right"><a href="https://github.com/tigerless-labs/agent-memory/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">31</a></td>
+<td align="right">+35,756 / −5,674</td>
+<td align="right">377</td>
+<td align="right">2,948 ★ · 184 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/ersinkoc/phonebox">phonebox</a></strong> · <a href="https://github.com/ersinkoc/phonebox/graphs/contributors">GitHub-listed contributor</a><br><sub>Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI c…</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>14 of 30 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/ersinkoc/phonebox/graphs/contributors">#4</a></td>
+<td align="right">30</td>
+<td align="right"><a href="https://github.com/ersinkoc/phonebox/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">30</a></td>
+<td align="right">+1,396 / −170</td>
+<td align="right">69</td>
+<td align="right">18,340 ★ · 1,815 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Sumanth077/Hands-On-AI-Engineering">Hands-On-AI-Engineering</a></strong> · <a href="https://github.com/Sumanth077/Hands-On-AI-Engineering/graphs/contributors">GitHub-listed contributor</a><br><sub>A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use cases.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>28 of 30 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Sumanth077/Hands-On-AI-Engineering/graphs/contributors">#4</a></td>
+<td align="right">30</td>
+<td align="right"><a href="https://github.com/Sumanth077/Hands-On-AI-Engineering/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">30</a></td>
+<td align="right">+3 / −1,014</td>
+<td align="right">95</td>
+<td align="right">4,247 ★ · 1,008 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/dosco/deeporg">deeporg</a></strong> · <a href="https://github.com/dosco/deeporg/graphs/contributors">GitHub-listed contributor</a><br><sub>DeepORG (formerly GraphJin) — one AI agent for your whole organization: databases, APIs, files, and code over MCP.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>27 of 30 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/dosco/deeporg/graphs/contributors">#4</a></td>
+<td align="right">30</td>
+<td align="right"><a href="https://github.com/dosco/deeporg/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">30</a></td>
+<td align="right">+2,562 / −166</td>
+<td align="right">75</td>
+<td align="right">3,265 ★ · 209 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/NationalSecurityAgency/ghidra">ghidra</a></strong> · <a href="https://github.com/NationalSecurityAgency/ghidra/graphs/contributors">GitHub-listed contributor</a><br><sub>Ghidra is a software reverse engineering (SRE) framework.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>14 of 29 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/NationalSecurityAgency/ghidra/graphs/contributors">#20</a></td>
+<td align="right">34</td>
+<td align="right"><a href="https://github.com/NationalSecurityAgency/ghidra/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">29</a></td>
+<td align="right">+626 / −125</td>
+<td align="right">36</td>
+<td align="right">103,451 ★ · 11,881 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/mvanhorn/last30days-skill">last30days-skill</a></strong> · <a href="https://github.com/mvanhorn/last30days-skill/graphs/contributors">GitHub-listed contributor</a><br><sub>The <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5984531293" data-permission-text="Title is private" data-url="https://github.com/rudycelekli/rudycelekli/issues/1" data-hovercard-type="pull_request" data-hovercard-url="/rudycelekli/rudycelekli/pull/1/hovercard" href="https://github.com/rudycelekli/rudycelekli/pull/1">#1</a> agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>23 of 27 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/mvanhorn/last30days-skill/graphs/contributors">#8</a></td>
+<td align="right">27</td>
+<td align="right"><a href="https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">27</a></td>
+<td align="right">+1,545 / −248</td>
+<td align="right">88</td>
+<td align="right">85,820 ★ · 7,773 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/cathrynlavery/diagram-design">diagram-design</a></strong> · <a href="https://github.com/cathrynlavery/diagram-design/graphs/contributors">GitHub-listed contributor</a><br><sub>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. N…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>27 of 27 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/cathrynlavery/diagram-design/graphs/contributors">#4</a></td>
+<td align="right">27</td>
+<td align="right"><a href="https://github.com/cathrynlavery/diagram-design/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">27</a></td>
+<td align="right">+3,393 / −233</td>
+<td align="right">85</td>
+<td align="right">82,970 ★ · 5,708 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/rociiu/talorys">talorys</a></strong> · <a href="https://github.com/rociiu/talorys/graphs/contributors">GitHub-listed contributor</a><br><sub>Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx create-talo…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>17 of 27 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/rociiu/talorys/graphs/contributors">#3</a></td>
+<td align="right">27</td>
+<td align="right"><a href="https://github.com/rociiu/talorys/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">27</a></td>
+<td align="right">+1,027 / −97</td>
+<td align="right">62</td>
+<td align="right">1,505 ★ · 150 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/OpenMontageInc/OpenMontage">OpenMontage</a></strong> · <a href="https://github.com/OpenMontageInc/OpenMontage/graphs/contributors">GitHub-listed contributor</a><br><sub>Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos,…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>16 of 26 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/OpenMontageInc/OpenMontage/graphs/contributors">#3</a></td>
+<td align="right">27</td>
+<td align="right"><a href="https://github.com/OpenMontageInc/OpenMontage/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">26</a></td>
+<td align="right">+13,227 / −909</td>
+<td align="right">160</td>
+<td align="right">89,677 ★ · 12,290 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Anil-matcha/suparagent">suparagent</a></strong> · <a href="https://github.com/Anil-matcha/suparagent/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instruct…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>18 of 25 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Anil-matcha/suparagent/graphs/contributors">#4</a></td>
+<td align="right">27</td>
+<td align="right"><a href="https://github.com/Anil-matcha/suparagent/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">25</a></td>
+<td align="right">+2,505 / −115</td>
+<td align="right">57</td>
+<td align="right">7,367 ★ · 979 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/c2g-dev/city2graph">city2graph</a></strong> · <a href="https://github.com/c2g-dev/city2graph/graphs/contributors">GitHub-listed contributor</a><br><sub>Transform geospatial relations into graphs for Graph Neural Networks and spatial network analysis.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>17 of 24 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/c2g-dev/city2graph/graphs/contributors">#3</a></td>
+<td align="right">33</td>
+<td align="right"><a href="https://github.com/c2g-dev/city2graph/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">24</a></td>
+<td align="right">+1,426 / −213</td>
+<td align="right">49</td>
+<td align="right">2,090 ★ · 217 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/hindsightai/hindsight">hindsight</a></strong> · <a href="https://github.com/hindsightai/hindsight/graphs/contributors">GitHub-listed contributor</a><br><sub>Hindsight: Agent Memory That Learns.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>23 of 24 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/hindsightai/hindsight/graphs/contributors">#13</a></td>
+<td align="right">24</td>
+<td align="right"><a href="https://github.com/hindsightai/hindsight/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">24</a></td>
+<td align="right">+1,546 / −116</td>
+<td align="right">58</td>
+<td align="right">75,020 ★ · 9,264 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/headroomlabs-ai/headroom">headroom</a></strong> · <a href="https://github.com/headroomlabs-ai/headroom/graphs/contributors">GitHub-listed contributor</a><br><sub>Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>16 of 20 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/headroomlabs-ai/headroom/graphs/contributors">#19</a></td>
+<td align="right">20</td>
+<td align="right"><a href="https://github.com/headroomlabs-ai/headroom/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">20</a></td>
+<td align="right">+2,127 / −107</td>
+<td align="right">51</td>
+<td align="right">82,311 ★ · 6,535 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/mark3labs/mcp-go">mcp-go</a></strong> · <a href="https://github.com/mark3labs/mcp-go/graphs/contributors">GitHub-listed contributor</a><br><sub>A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>20 of 20 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/mark3labs/mcp-go/graphs/contributors">#5</a></td>
+<td align="right">20</td>
+<td align="right"><a href="https://github.com/mark3labs/mcp-go/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">20</a></td>
+<td align="right">+1,281 / −332</td>
+<td align="right">48</td>
+<td align="right">9,296 ★ · 989 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/JayLZhou/nano-ontology">nano-ontology</a></strong> · <a href="https://github.com/JayLZhou/nano-ontology/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source software.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>19 of 20 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/JayLZhou/nano-ontology/graphs/contributors">#2</a></td>
+<td align="right">20</td>
+<td align="right"><a href="https://github.com/JayLZhou/nano-ontology/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">20</a></td>
+<td align="right">+1,054 / −112</td>
+<td align="right">51</td>
+<td align="right">233 ★ · 28 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/nvdriver/nvdriver">nvdriver</a></strong> · <a href="https://github.com/nvdriver/nvdriver/graphs/contributors">GitHub-listed contributor</a><br><sub>Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>7 of 19 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/nvdriver/nvdriver/graphs/contributors">#18</a></td>
+<td align="right">20</td>
+<td align="right"><a href="https://github.com/nvdriver/nvdriver/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">19</a></td>
+<td align="right">+1,103 / −77</td>
+<td align="right">32</td>
+<td align="right">9,543 ★ · 1,205 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/clipy-recorder/clipy">clipy</a></strong> · <a href="https://github.com/clipy-recorder/clipy/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>15 of 19 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/clipy-recorder/clipy/graphs/contributors">#7</a></td>
+<td align="right">19</td>
+<td align="right"><a href="https://github.com/clipy-recorder/clipy/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">19</a></td>
+<td align="right">+556 / −48</td>
+<td align="right">41</td>
+<td align="right">4,235 ★ · 4,838 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/morluto/jacobian">jacobian</a></strong> · <a href="https://github.com/morluto/jacobian/graphs/contributors">GitHub-listed contributor</a><br><sub>Composable mathematics tools for agents.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>16 of 18 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/morluto/jacobian/graphs/contributors">#7</a></td>
+<td align="right">18</td>
+<td align="right"><a href="https://github.com/morluto/jacobian/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">18</a></td>
+<td align="right">+3,318 / −131</td>
+<td align="right">54</td>
+<td align="right">380 ★ · 59 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Thysrael/Horizon">Horizon</a></strong> · <a href="https://github.com/Thysrael/Horizon/graphs/contributors">GitHub-listed contributor</a><br><sub>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>17 of 17 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Thysrael/Horizon/graphs/contributors">#2</a></td>
+<td align="right">29</td>
+<td align="right"><a href="https://github.com/Thysrael/Horizon/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">17</a></td>
+<td align="right">+661 / −39</td>
+<td align="right">38</td>
+<td align="right">16,058 ★ · 2,357 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/mjmirza/app-store-compliance">app-store-compliance</a></strong> · <a href="https://github.com/mjmirza/app-store-compliance/graphs/contributors">GitHub-listed contributor</a><br><sub>Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy m…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>13 of 17 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/mjmirza/app-store-compliance/graphs/contributors">#2</a></td>
+<td align="right">17</td>
+<td align="right"><a href="https://github.com/mjmirza/app-store-compliance/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">17</a></td>
+<td align="right">+1,100 / −101</td>
+<td align="right">40</td>
+<td align="right">12,056 ★ · 876 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/The-PR-Agent/pr-agent">pr-agent</a></strong> · <a href="https://github.com/The-PR-Agent/pr-agent/graphs/contributors">GitHub-listed contributor</a><br><sub>🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>16 of 16 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/The-PR-Agent/pr-agent/graphs/contributors">#29</a></td>
+<td align="right">16</td>
+<td align="right"><a href="https://github.com/The-PR-Agent/pr-agent/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">16</a></td>
+<td align="right">+653 / −37</td>
+<td align="right">38</td>
+<td align="right">17,154 ★ · 2,311 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/liseami/CCBaga">CCBaga</a></strong> · <a href="https://github.com/liseami/CCBaga/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source software.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>14 of 15 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/liseami/CCBaga/graphs/contributors">#2</a></td>
+<td align="right">24</td>
+<td align="right"><a href="https://github.com/liseami/CCBaga/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">15</a></td>
+<td align="right">+1,913 / −78</td>
+<td align="right">59</td>
+<td align="right">3,875 ★ · 396 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/crateosai/warehouse-twin">warehouse-twin</a></strong> · <a href="https://github.com/crateosai/warehouse-twin/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source framework for building warehouse digital twins, replaying operational data and simulating warehouse processes in 3D.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>8 of 15 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/crateosai/warehouse-twin/graphs/contributors">#2</a></td>
+<td align="right">16</td>
+<td align="right"><a href="https://github.com/crateosai/warehouse-twin/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">15</a></td>
+<td align="right">+394 / −29</td>
+<td align="right">30</td>
+<td align="right">139 ★ · 34 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/AgriciDaniel/claude-seo">claude-seo</a></strong> · <a href="https://github.com/AgriciDaniel/claude-seo/graphs/contributors">GitHub-listed contributor</a><br><sub>Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agen…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>14 of 15 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/AgriciDaniel/claude-seo/graphs/contributors">#5</a></td>
+<td align="right">15</td>
+<td align="right"><a href="https://github.com/AgriciDaniel/claude-seo/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">15</a></td>
+<td align="right">+695 / −36</td>
+<td align="right">38</td>
+<td align="right">36,291 ★ · 4,712 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/apekshik/anymachine">anymachine</a></strong> · <a href="https://github.com/apekshik/anymachine/graphs/contributors">GitHub-listed contributor</a><br><sub>Working mechanical rigs from a generated mesh: hinges, legs, and soft goods, every control a 0-1 parameter.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>12 of 15 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/apekshik/anymachine/graphs/contributors">#1</a></td>
+<td align="right">15</td>
+<td align="right"><a href="https://github.com/apekshik/anymachine/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">15</a></td>
+<td align="right">+433 / −107</td>
+<td align="right">25</td>
+<td align="right">1,669 ★ · 175 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/CopilotKit/OpenBot">OpenBot</a></strong> · <a href="https://github.com/CopilotKit/OpenBot/graphs/contributors">GitHub-listed contributor</a><br><sub>The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any to…</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>10 of 14 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/CopilotKit/OpenBot/graphs/contributors">#18</a></td>
+<td align="right">14</td>
+<td align="right"><a href="https://github.com/CopilotKit/OpenBot/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">14</a></td>
+<td align="right">+1,760 / −268</td>
+<td align="right">51</td>
+<td align="right">16,424 ★ · 2,081 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/ruvnet/RuVector">RuVector</a></strong> · <a href="https://github.com/ruvnet/RuVector/graphs/contributors">GitHub-listed contributor</a><br><sub>RuVector provides High Performance, Real-Time decisions and agent memory , Self-Learning Ai, Vector GNN DB built in Rust.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>13 of 13 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/ruvnet/RuVector/graphs/contributors">#4</a></td>
+<td align="right">70</td>
+<td align="right"><a href="https://github.com/ruvnet/RuVector/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">13</a></td>
+<td align="right">+4,811 / −1,018</td>
+<td align="right">133</td>
+<td align="right">4,755 ★ · 640 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/BaaRai/ARTEX">ARTEX</a></strong> · <a href="https://github.com/BaaRai/ARTEX/graphs/contributors">GitHub-listed contributor</a><br><sub>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AG…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>10 of 12 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/BaaRai/ARTEX/graphs/contributors">#20</a></td>
+<td align="right">12</td>
+<td align="right"><a href="https://github.com/BaaRai/ARTEX/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">12</a></td>
+<td align="right">+757 / −57</td>
+<td align="right">38</td>
+<td align="right">46,595 ★ · 16,787 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/anmolkapil/plexo">plexo</a></strong> · <a href="https://github.com/anmolkapil/plexo/graphs/contributors">GitHub-listed contributor</a><br><sub>Speed up downloads by combining multiple network connections in parallel.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>11 of 12 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/anmolkapil/plexo/graphs/contributors">#5</a></td>
+<td align="right">12</td>
+<td align="right"><a href="https://github.com/anmolkapil/plexo/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">12</a></td>
+<td align="right">+293 / −32</td>
+<td align="right">25</td>
+<td align="right">6,305 ★ · 492 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/TestSprite/testsprite-cli">testsprite-cli</a></strong> · <a href="https://github.com/TestSprite/testsprite-cli/graphs/contributors">GitHub-listed contributor</a><br><sub>Official TestSprite CLI — AI-powered automated testing from your terminal.</sub></td>
+<td align="left"><strong>Testing &amp; evaluation</strong><br><sub>4 of 12 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/TestSprite/testsprite-cli/graphs/contributors">#8</a></td>
+<td align="right">12</td>
+<td align="right"><a href="https://github.com/TestSprite/testsprite-cli/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">12</a></td>
+<td align="right">+40 / −19</td>
+<td align="right">13</td>
+<td align="right">5,214 ★ · 308 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Gradiated/grad">grad</a></strong> · <a href="https://github.com/Gradiated/grad/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source post-training stack for developers. Train, evaluate and ship task-specific models.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>10 of 12 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Gradiated/grad/graphs/contributors">#3</a></td>
+<td align="right">12</td>
+<td align="right"><a href="https://github.com/Gradiated/grad/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">12</a></td>
+<td align="right">+930 / −109</td>
+<td align="right">41</td>
+<td align="right">1,509 ★ · 86 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/ktwu01/benchmark-radar">benchmark-radar</a></strong> · <a href="https://github.com/ktwu01/benchmark-radar/graphs/contributors">GitHub-listed contributor</a><br><sub>The largest and latest Living Database and Search Engine for AI Benchmarks and Evaluation. Track 62,500+ AI benchmark, eval, dataset, and data-qualit…</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>5 of 11 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/ktwu01/benchmark-radar/graphs/contributors">#9</a></td>
+<td align="right">25</td>
+<td align="right"><a href="https://github.com/ktwu01/benchmark-radar/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">11</a></td>
+<td align="right">+2,030 / −69</td>
+<td align="right">33</td>
+<td align="right">458 ★ · 65 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/latent-spaces/brag">brag</a></strong> · <a href="https://github.com/latent-spaces/brag/graphs/contributors">GitHub-listed contributor</a><br><sub>You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>4 of 11 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/latent-spaces/brag/graphs/contributors">#2</a></td>
+<td align="right">11</td>
+<td align="right"><a href="https://github.com/latent-spaces/brag/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">11</a></td>
+<td align="right">+90 / −46</td>
+<td align="right">18</td>
+<td align="right">24,523 ★ · 1,918 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/trailhq/Trail-Code">Trail-Code</a></strong> · <a href="https://github.com/trailhq/Trail-Code/graphs/contributors">GitHub-listed contributor</a><br><sub>One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they p…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>9 of 11 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/trailhq/Trail-Code/graphs/contributors">#6</a></td>
+<td align="right">11</td>
+<td align="right"><a href="https://github.com/trailhq/Trail-Code/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">11</a></td>
+<td align="right">+725 / −110</td>
+<td align="right">30</td>
+<td align="right">11,837 ★ · 1,060 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/konic-labs/kubic">kubic</a></strong> · <a href="https://github.com/konic-labs/kubic/graphs/contributors">GitHub-listed contributor</a><br><sub>Agentic coding, in your control.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>9 of 10 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/konic-labs/kubic/graphs/contributors">#3</a></td>
+<td align="right">11</td>
+<td align="right"><a href="https://github.com/konic-labs/kubic/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">10</a></td>
+<td align="right">+764 / −110</td>
+<td align="right">46</td>
+<td align="right">34 ★ · 1 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Nutlope/hallmark">hallmark</a></strong> · <a href="https://github.com/Nutlope/hallmark/graphs/contributors">GitHub-listed contributor</a><br><sub>Anti-AI-slop design skill for Claude Code, Cursor, and Codex.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>6 of 10 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Nutlope/hallmark/graphs/contributors">#3</a></td>
+<td align="right">10</td>
+<td align="right"><a href="https://github.com/Nutlope/hallmark/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">10</a></td>
+<td align="right">+360 / −31</td>
+<td align="right">16</td>
+<td align="right">71,423 ★ · 4,118 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Tencent/WeKnora">WeKnora</a></strong> · <a href="https://github.com/Tencent/WeKnora/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>10 of 10 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Tencent/WeKnora/graphs/contributors">#54</a></td>
+<td align="right">10</td>
+<td align="right"><a href="https://github.com/Tencent/WeKnora/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">10</a></td>
+<td align="right">+1,389 / −103</td>
+<td align="right">20</td>
+<td align="right">39,706 ★ · 5,691 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/retentioneering/retentioneering-tools">retentioneering-tools</a></strong> · <a href="https://github.com/retentioneering/retentioneering-tools/graphs/contributors">GitHub-listed contributor</a><br><sub>Python toolkit, MCP server, and agent skills for reproducible, auditable clickstream and event log analytics. Helps AI agents, data scientists and an…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>10 of 10 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/retentioneering/retentioneering-tools/graphs/contributors">#4</a></td>
+<td align="right">10</td>
+<td align="right"><a href="https://github.com/retentioneering/retentioneering-tools/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">10</a></td>
+<td align="right">+1,196 / −120</td>
+<td align="right">51</td>
+<td align="right">955 ★ · 142 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/facebookresearch/swe-sweep">swe-sweep</a></strong> · <a href="https://github.com/facebookresearch/swe-sweep/graphs/contributors">GitHub-listed contributor</a><br><sub>How many bugs can LMs find &amp; fix in large codebases?</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>8 of 10 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/facebookresearch/swe-sweep/graphs/contributors">#1</a></td>
+<td align="right">10</td>
+<td align="right"><a href="https://github.com/facebookresearch/swe-sweep/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">10</a></td>
+<td align="right">+578 / −117</td>
+<td align="right">118</td>
+<td align="right">287 ★ · 34 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Graphicle-AI/graphicle">graphicle</a></strong> · <a href="https://github.com/Graphicle-AI/graphicle/graphs/contributors">GitHub-listed contributor</a><br><sub>Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>9 of 9 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Graphicle-AI/graphicle/graphs/contributors">#4</a></td>
+<td align="right">9</td>
+<td align="right"><a href="https://github.com/Graphicle-AI/graphicle/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">9</a></td>
+<td align="right">+382 / −31</td>
+<td align="right">16</td>
+<td align="right">666 ★ · 53 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/tt-a1i/archify">archify</a></strong> · <a href="https://github.com/tt-a1i/archify/graphs/contributors">GitHub-listed contributor</a><br><sub>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthr…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>5 of 8 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/tt-a1i/archify/graphs/contributors">#18</a></td>
+<td align="right">11</td>
+<td align="right"><a href="https://github.com/tt-a1i/archify/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">8</a></td>
+<td align="right">+480 / −125</td>
+<td align="right">72</td>
+<td align="right">112,306 ★ · 7,704 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/heygen-com/hyperframes">hyperframes</a></strong> · <a href="https://github.com/heygen-com/hyperframes/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>6 of 8 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/heygen-com/hyperframes/graphs/contributors">#28</a></td>
+<td align="right">8</td>
+<td align="right"><a href="https://github.com/heygen-com/hyperframes/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">8</a></td>
+<td align="right">+466 / −12</td>
+<td align="right">15</td>
+<td align="right">110,458 ★ · 10,310 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/google-research/harness2">harness2</a></strong> · <a href="https://github.com/google-research/harness2/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source software.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>8 of 8 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/google-research/harness2/graphs/contributors">#1</a></td>
+<td align="right">8</td>
+<td align="right"><a href="https://github.com/google-research/harness2/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">8</a></td>
+<td align="right">+3,201 / −12</td>
+<td align="right">31</td>
+<td align="right">30,308 ★ · 3,028 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/wici-ai/inferssd">inferssd</a></strong> · <a href="https://github.com/wici-ai/inferssd/graphs/contributors">GitHub-listed contributor</a><br><sub>Run models larger than your RAM or VRAM by streaming MoE experts from SSD. Built on llama.cpp.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>6 of 8 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/wici-ai/inferssd/graphs/contributors">#5</a></td>
+<td align="right">8</td>
+<td align="right"><a href="https://github.com/wici-ai/inferssd/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">8</a></td>
+<td align="right">+228 / −34</td>
+<td align="right">19</td>
+<td align="right">1,172 ★ · 151 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Kentucky-ai/opentakeoff">opentakeoff</a></strong> · <a href="https://github.com/Kentucky-ai/opentakeoff/graphs/contributors">GitHub-listed contributor</a><br><sub>Free, open-source construction takeoff, estimating and bidding that runs on your computer. Add AI models from the Kentucky AI marketplace that read y…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>6 of 7 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Kentucky-ai/opentakeoff/graphs/contributors">#7</a></td>
+<td align="right">7</td>
+<td align="right"><a href="https://github.com/Kentucky-ai/opentakeoff/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">7</a></td>
+<td align="right">+218 / −55</td>
+<td align="right">36</td>
+<td align="right">1,188 ★ · 261 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/aindeev/agent-chrome-relay">agent-chrome-relay</a></strong> · <a href="https://github.com/aindeev/agent-chrome-relay/graphs/contributors">GitHub-listed contributor</a><br><sub>Let your AI agents use your Chrome, signed in as you, in background tabs. By Alexey Indeev · blog: read.aindeev.com · X: @AlexeyIndeev.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>7 of 7 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/aindeev/agent-chrome-relay/graphs/contributors">#2</a></td>
+<td align="right">7</td>
+<td align="right"><a href="https://github.com/aindeev/agent-chrome-relay/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">7</a></td>
+<td align="right">+715 / −33</td>
+<td align="right">25</td>
+<td align="right">176 ★ · 13 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/storytold/craft-anything">craft-anything</a></strong> · <a href="https://github.com/storytold/craft-anything/graphs/contributors">GitHub-listed contributor</a><br><sub>Craft Anything: understand how any software works, and craft your own.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>2 of 6 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/storytold/craft-anything/graphs/contributors">#41</a></td>
+<td align="right">6</td>
+<td align="right"><a href="https://github.com/storytold/craft-anything/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">6</a></td>
+<td align="right">+499 / −74</td>
+<td align="right">42</td>
+<td align="right">54,090 ★ · 10,635 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/antchfx/xpath">xpath</a></strong> · <a href="https://github.com/antchfx/xpath/graphs/contributors">GitHub-listed contributor</a><br><sub>XPath package for golang, supports HTML, XML, JSON document query and more.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>4 of 6 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/antchfx/xpath/graphs/contributors">#5</a></td>
+<td align="right">6</td>
+<td align="right"><a href="https://github.com/antchfx/xpath/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">6</a></td>
+<td align="right">+420 / −61</td>
+<td align="right">16</td>
+<td align="right">742 ★ · 123 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/esconsulting-io/knowwise">knowwise</a></strong> · <a href="https://github.com/esconsulting-io/knowwise/graphs/contributors">GitHub-listed contributor</a><br><sub>Ad-hoc Knowledge Base.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>5 of 6 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/esconsulting-io/knowwise/graphs/contributors">#4</a></td>
+<td align="right">6</td>
+<td align="right"><a href="https://github.com/esconsulting-io/knowwise/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">6</a></td>
+<td align="right">+366 / −134</td>
+<td align="right">22</td>
+<td align="right">1 ★ · 2 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/affaan-m/ECC">ECC</a></strong> · <a href="https://github.com/affaan-m/ECC/graphs/contributors">GitHub-listed contributor</a><br><sub>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Openco…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>4 of 5 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/affaan-m/ECC/graphs/contributors">#60</a></td>
+<td align="right">8</td>
+<td align="right"><a href="https://github.com/affaan-m/ECC/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">5</a></td>
+<td align="right">+263 / −35</td>
+<td align="right">12</td>
+<td align="right">324,959 ★ · 47,517 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/ag-ui-protocol/ag-ui">ag-ui</a></strong> · <a href="https://github.com/ag-ui-protocol/ag-ui/graphs/contributors">GitHub-listed contributor</a><br><sub>AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>4 of 5 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/ag-ui-protocol/ag-ui/graphs/contributors">#48</a></td>
+<td align="right">7</td>
+<td align="right"><a href="https://github.com/ag-ui-protocol/ag-ui/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">5</a></td>
+<td align="right">+486 / −3</td>
+<td align="right">10</td>
+<td align="right">23,113 ★ · 2,050 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/designfuchen/word-atlas">word-atlas</a></strong> · <a href="https://github.com/designfuchen/word-atlas/graphs/contributors">GitHub-listed contributor</a><br><sub>词光 · Word Atlas — Illustrated IELTS vocabulary with 7,298 words, UK/US audio and FSRS review. Open-source app + CC BY 4.0 dataset.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>5 of 5 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/designfuchen/word-atlas/graphs/contributors">#3</a></td>
+<td align="right">7</td>
+<td align="right"><a href="https://github.com/designfuchen/word-atlas/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">5</a></td>
+<td align="right">+148 / −11</td>
+<td align="right">11</td>
+<td align="right">6,128 ★ · 1,285 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/infiniflow/ragflow">ragflow</a></strong> · <a href="https://github.com/infiniflow/ragflow/graphs/contributors">GitHub-listed contributor</a><br><sub>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>4 of 5 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/infiniflow/ragflow/graphs/contributors">#161</a></td>
+<td align="right">5</td>
+<td align="right"><a href="https://github.com/infiniflow/ragflow/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">5</a></td>
+<td align="right">+238 / −4</td>
+<td align="right">10</td>
+<td align="right">95,698 ★ · 11,648 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/google-research/timesfm">timesfm</a></strong> · <a href="https://github.com/google-research/timesfm/graphs/contributors">GitHub-listed contributor</a><br><sub>TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>4 of 5 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/google-research/timesfm/graphs/contributors">#12</a></td>
+<td align="right">5</td>
+<td align="right"><a href="https://github.com/google-research/timesfm/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">5</a></td>
+<td align="right">+362 / −13</td>
+<td align="right">11</td>
+<td align="right">36,526 ★ · 3,628 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/ArnasDon/wacrm">wacrm</a></strong> · <a href="https://github.com/ArnasDon/wacrm/graphs/contributors">GitHub-listed contributor</a><br><sub>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>4 of 5 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/ArnasDon/wacrm/graphs/contributors">#6</a></td>
+<td align="right">5</td>
+<td align="right"><a href="https://github.com/ArnasDon/wacrm/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">5</a></td>
+<td align="right">+142 / −22</td>
+<td align="right">10</td>
+<td align="right">5,007 ★ · 8,125 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/danieldaeschle/rusty-teams">rusty-teams</a></strong> · <a href="https://github.com/danieldaeschle/rusty-teams/graphs/contributors">GitHub-listed contributor</a><br><sub>A fast, native Microsoft Teams chat client.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>4 of 5 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/danieldaeschle/rusty-teams/graphs/contributors">#26</a></td>
+<td align="right">5</td>
+<td align="right"><a href="https://github.com/danieldaeschle/rusty-teams/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">5</a></td>
+<td align="right">+149 / −15</td>
+<td align="right">6</td>
+<td align="right">3,357 ★ · 355 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/facebookresearch/meta-agents-research-environments">meta-agents-research-environments</a></strong> · <a href="https://github.com/facebookresearch/meta-agents-research-environments/graphs/contributors">GitHub-listed contributor</a><br><sub>Meta Agents Research Environments is a comprehensive platform designed to evaluate AI agents in dynamic, realistic scenarios. Unlike static benchmark…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>4 of 5 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/facebookresearch/meta-agents-research-environments/graphs/contributors">#4</a></td>
+<td align="right">5</td>
+<td align="right"><a href="https://github.com/facebookresearch/meta-agents-research-environments/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">5</a></td>
+<td align="right">+606 / −15</td>
+<td align="right">13</td>
+<td align="right">598 ★ · 92 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/beenuar/AiSOC">AiSOC</a></strong> · <a href="https://github.com/beenuar/AiSOC/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every age…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>4 of 4 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/beenuar/AiSOC/graphs/contributors">#9</a></td>
+<td align="right">7</td>
+<td align="right"><a href="https://github.com/beenuar/AiSOC/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">4</a></td>
+<td align="right">+308 / −25</td>
+<td align="right">9</td>
+<td align="right">9,179 ★ · 1,017 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/openclaw/openclaw">openclaw</a></strong> · <a href="https://github.com/openclaw/openclaw/commits?author=rudycelekli">Default-branch commit verified</a><br><sub>The AI that really does things. Any OS. Any Platform. The lobster way. 🦞.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>4 of 4 merged PRs</sub></td>
+<td align="right">—</td>
+<td align="right">4</td>
+<td align="right"><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">4</a></td>
+<td align="right">+681 / −17</td>
+<td align="right">12</td>
+<td align="right">396,443 ★ · 83,255 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/bee-san/Ciphey">Ciphey</a></strong> · <a href="https://github.com/bee-san/Ciphey/graphs/contributors">GitHub-listed contributor</a><br><sub>⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>4 of 4 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/bee-san/Ciphey/graphs/contributors">#25</a></td>
+<td align="right">4</td>
+<td align="right"><a href="https://github.com/bee-san/Ciphey/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">4</a></td>
+<td align="right">+166 / −17</td>
+<td align="right">4</td>
+<td align="right">21,849 ★ · 1,459 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/jesdga95/basalt">basalt</a></strong> · <a href="https://github.com/jesdga95/basalt/graphs/contributors">GitHub-listed contributor</a><br><sub>Local inference engine optimized for NVIDIA Blackwell.</sub></td>
+<td align="left"><strong>Agent infrastructure</strong><br><sub>3 of 4 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/jesdga95/basalt/graphs/contributors">#113</a></td>
+<td align="right">4</td>
+<td align="right"><a href="https://github.com/jesdga95/basalt/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">4</a></td>
+<td align="right">+272 / −17</td>
+<td align="right">17</td>
+<td align="right">8,520 ★ · 1,391 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/bee-san/pyWhat">pyWhat</a></strong> · <a href="https://github.com/bee-san/pyWhat/graphs/contributors">GitHub-listed contributor</a><br><sub>🐸 Identify anything. pyWhat easily lets you identify emails, IP addresses, and more. Feed it a .pcap file or some text and it'll tell you what it is!…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>4 of 4 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/bee-san/pyWhat/graphs/contributors">#16</a></td>
+<td align="right">4</td>
+<td align="right"><a href="https://github.com/bee-san/pyWhat/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">4</a></td>
+<td align="right">+222 / −5</td>
+<td align="right">9</td>
+<td align="right">7,370 ★ · 393 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/erkamyaman/sleepytoken">sleepytoken</a></strong> · <a href="https://github.com/erkamyaman/sleepytoken/graphs/contributors">GitHub-listed contributor</a><br><sub>Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>3 of 4 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/erkamyaman/sleepytoken/graphs/contributors">#18</a></td>
+<td align="right">4</td>
+<td align="right"><a href="https://github.com/erkamyaman/sleepytoken/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">4</a></td>
+<td align="right">+229 / −17</td>
+<td align="right">8</td>
+<td align="right">2,262 ★ · 215 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/antchfx/xmlquery">xmlquery</a></strong> · <a href="https://github.com/antchfx/xmlquery/graphs/contributors">GitHub-listed contributor</a><br><sub>xmlquery is Golang XPath package for XML query.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>3 of 4 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/antchfx/xmlquery/graphs/contributors">#4</a></td>
+<td align="right">4</td>
+<td align="right"><a href="https://github.com/antchfx/xmlquery/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">4</a></td>
+<td align="right">+259 / −5</td>
+<td align="right">8</td>
+<td align="right">489 ★ · 107 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/google-labs-code/stitch-skills">stitch-skills</a></strong> · <a href="https://github.com/google-labs-code/stitch-skills/graphs/contributors">GitHub-listed contributor</a><br><sub>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with codi…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>3 of 3 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/google-labs-code/stitch-skills/graphs/contributors">#3</a></td>
+<td align="right">9</td>
+<td align="right"><a href="https://github.com/google-labs-code/stitch-skills/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">3</a></td>
+<td align="right">+240 / −26</td>
+<td align="right">11</td>
+<td align="right">18,474 ★ · 1,810 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/google-deepmind/concordia">concordia</a></strong> · <a href="https://github.com/google-deepmind/concordia/graphs/contributors">GitHub-listed contributor</a><br><sub>A library for generative social simulation.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>2 of 3 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/google-deepmind/concordia/graphs/contributors">#16</a></td>
+<td align="right">5</td>
+<td align="right"><a href="https://github.com/google-deepmind/concordia/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">3</a></td>
+<td align="right">+363 / −4</td>
+<td align="right">7</td>
+<td align="right">1,992 ★ · 427 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/codecrafters-io/build-your-own-x">build-your-own-x</a></strong> · <a href="https://github.com/codecrafters-io/build-your-own-x/graphs/contributors">GitHub-listed contributor</a><br><sub>Master programming by recreating your favorite technologies from scratch.</sub></td>
+<td align="left"><strong>Developer experience</strong><br><sub>2 of 3 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/codecrafters-io/build-your-own-x/graphs/contributors">#9</a></td>
+<td align="right">3</td>
+<td align="right"><a href="https://github.com/codecrafters-io/build-your-own-x/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">3</a></td>
+<td align="right">+3 / −1</td>
+<td align="right">3</td>
+<td align="right">570,018 ★ · 53,160 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Panniantong/Agent-Reach">Agent-Reach</a></strong> · <a href="https://github.com/Panniantong/Agent-Reach/graphs/contributors">GitHub-listed contributor</a><br><sub>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>3 of 3 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Panniantong/Agent-Reach/graphs/contributors">#8</a></td>
+<td align="right">3</td>
+<td align="right"><a href="https://github.com/Panniantong/Agent-Reach/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">3</a></td>
+<td align="right">+140 / −19</td>
+<td align="right">6</td>
+<td align="right">122,140 ★ · 11,098 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/cloudflare/security-audit-skill">security-audit-skill</a></strong> · <a href="https://github.com/cloudflare/security-audit-skill/graphs/contributors">GitHub-listed contributor</a><br><sub>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings.</sub></td>
+<td align="left"><strong>Testing &amp; evaluation</strong><br><sub>2 of 3 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/cloudflare/security-audit-skill/graphs/contributors">#3</a></td>
+<td align="right">3</td>
+<td align="right"><a href="https://github.com/cloudflare/security-audit-skill/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">3</a></td>
+<td align="right">+134 / −8</td>
+<td align="right">6</td>
+<td align="right">88,941 ★ · 6,127 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/we-promise/sure">sure</a></strong> · <a href="https://github.com/we-promise/sure/graphs/contributors">GitHub-listed contributor</a><br><sub>The personal finance app for everyone (by everyone).</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>2 of 3 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/we-promise/sure/graphs/contributors">#131</a></td>
+<td align="right">3</td>
+<td align="right"><a href="https://github.com/we-promise/sure/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">3</a></td>
+<td align="right">+23 / −6</td>
+<td align="right">9</td>
+<td align="right">19,591 ★ · 1,771 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/haydenschmitty/floorplan">floorplan</a></strong> · <a href="https://github.com/haydenschmitty/floorplan/graphs/contributors">GitHub-listed contributor</a><br><sub>See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>2 of 3 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/haydenschmitty/floorplan/graphs/contributors">#7</a></td>
+<td align="right">3</td>
+<td align="right"><a href="https://github.com/haydenschmitty/floorplan/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">3</a></td>
+<td align="right">+141 / −8</td>
+<td align="right">16</td>
+<td align="right">8,499 ★ · 802 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/truefoundry/trueforge">trueforge</a></strong> · <a href="https://github.com/truefoundry/trueforge/graphs/contributors">GitHub-listed contributor</a><br><sub>The open-source agent harness - the runtime layer that turns an LLM into a working agent.</sub></td>
+<td align="left"><strong>Developer experience</strong><br><sub>2 of 3 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/truefoundry/trueforge/graphs/contributors">#29</a></td>
+<td align="right">3</td>
+<td align="right"><a href="https://github.com/truefoundry/trueforge/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">3</a></td>
+<td align="right">+36 / −17</td>
+<td align="right">6</td>
+<td align="right">7,344 ★ · 626 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Softeria/ms-365-mcp-server">ms-365-mcp-server</a></strong> · <a href="https://github.com/Softeria/ms-365-mcp-server/graphs/contributors">GitHub-listed contributor</a><br><sub>A Model Context Protocol (MCP) server for interacting with Microsoft 365 and Microsoft Office services through the Graph API.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>2 of 3 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Softeria/ms-365-mcp-server/graphs/contributors">#15</a></td>
+<td align="right">3</td>
+<td align="right"><a href="https://github.com/Softeria/ms-365-mcp-server/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">3</a></td>
+<td align="right">+336 / −52</td>
+<td align="right">12</td>
+<td align="right">1,228 ★ · 438 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/morluto/leantoken">leantoken</a></strong> · <a href="https://github.com/morluto/leantoken/graphs/contributors">GitHub-listed contributor</a><br><sub>Code intelligence for agents: find the code that matters and keep your context window and tokens lean.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>3 of 3 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/morluto/leantoken/graphs/contributors">#4</a></td>
+<td align="right">3</td>
+<td align="right"><a href="https://github.com/morluto/leantoken/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">3</a></td>
+<td align="right">+430 / −22</td>
+<td align="right">8</td>
+<td align="right">206 ★ · 44 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/esconsulting-io/sugarbun">sugarbun</a></strong> · <a href="https://github.com/esconsulting-io/sugarbun/graphs/contributors">GitHub-listed contributor</a><br><sub>JavaScript runtime for one off modules and scripts.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>2 of 3 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/esconsulting-io/sugarbun/graphs/contributors">#5</a></td>
+<td align="right">3</td>
+<td align="right"><a href="https://github.com/esconsulting-io/sugarbun/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">3</a></td>
+<td align="right">+25 / −9</td>
+<td align="right">5</td>
+<td align="right">3 ★ · 0 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/debpalash/OpenGTM">OpenGTM</a></strong> · <a href="https://github.com/debpalash/OpenGTM/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source, self-hosted alternative to Clay.com for lead sourcing, enrichment waterfalls, AI research, buying signals, and outbound automation.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>2 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/debpalash/OpenGTM/graphs/contributors">#3</a></td>
+<td align="right">60</td>
+<td align="right"><a href="https://github.com/debpalash/OpenGTM/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+409 / −38</td>
+<td align="right">5</td>
+<td align="right">247 ★ · 65 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/HKUDS/nanobot">nanobot</a></strong> · <a href="https://github.com/HKUDS/nanobot/graphs/contributors">GitHub-listed contributor</a><br><sub>Your lightweight open-source personal agent.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>2 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/HKUDS/nanobot/graphs/contributors">#113</a></td>
+<td align="right">3</td>
+<td align="right"><a href="https://github.com/HKUDS/nanobot/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+163 / −52</td>
+<td align="right">7</td>
+<td align="right">50,871 ★ · 8,831 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/unslothai/unsloth">unsloth</a></strong> · <a href="https://github.com/unslothai/unsloth/graphs/contributors">GitHub-listed contributor</a><br><sub>Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>2 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/unslothai/unsloth/graphs/contributors">#181</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/unslothai/unsloth/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+234 / −33</td>
+<td align="right">7</td>
+<td align="right">84,688 ★ · 7,928 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/agno-agi/agno">agno</a></strong> · <a href="https://github.com/agno-agi/agno/graphs/contributors">GitHub-listed contributor</a><br><sub>The proactive agent platform.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>2 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/agno-agi/agno/graphs/contributors">#122</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/agno-agi/agno/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+402 / −8</td>
+<td align="right">5</td>
+<td align="right">43,553 ★ · 6,477 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/lightpanda-io/browser">browser</a></strong> · <a href="https://github.com/lightpanda-io/browser/graphs/contributors">GitHub-listed contributor</a><br><sub>Lightpanda: the headless browser designed for AI and automation.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>2 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/lightpanda-io/browser/graphs/contributors">#59</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/lightpanda-io/browser/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+102 / −6</td>
+<td align="right">3</td>
+<td align="right">43,516 ★ · 2,233 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/milind-soni/OpenMausBot">OpenMausBot</a></strong> · <a href="https://github.com/milind-soni/OpenMausBot/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source Grok Bot alternative with a virtual machine that bots can use.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>2 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/milind-soni/OpenMausBot/graphs/contributors">#226</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+17 / −1</td>
+<td align="right">4</td>
+<td align="right">32,855 ★ · 4,762 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/huggingface/lerobot">lerobot</a></strong> · <a href="https://github.com/huggingface/lerobot/graphs/contributors">GitHub-listed contributor</a><br><sub>🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning.</sub></td>
+<td align="left"><strong>Testing &amp; evaluation</strong><br><sub>1 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/huggingface/lerobot/graphs/contributors">#59</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/huggingface/lerobot/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+94 / −14</td>
+<td align="right">4</td>
+<td align="right">29,569 ★ · 6,290 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/bee-san/RustScan">RustScan</a></strong> · <a href="https://github.com/bee-san/RustScan/graphs/contributors">GitHub-listed contributor</a><br><sub>🤖 The Modern Port Scanner 🤖.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>2 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/bee-san/RustScan/graphs/contributors">#27</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/bee-san/RustScan/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+68 / −2</td>
+<td align="right">2</td>
+<td align="right">20,975 ★ · 1,439 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/lz4/lz4">lz4</a></strong> · <a href="https://github.com/lz4/lz4/graphs/contributors">GitHub-listed contributor</a><br><sub>Extremely Fast Compression algorithm.</sub></td>
+<td align="left"><strong>Product capability</strong><br><sub>1 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/lz4/lz4/graphs/contributors">#72</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/lz4/lz4/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+39 / −3</td>
+<td align="right">4</td>
+<td align="right">12,976 ★ · 1,716 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/JetBrains/thinkrail">thinkrail</a></strong> · <a href="https://github.com/JetBrains/thinkrail/graphs/contributors">GitHub-listed contributor</a><br><sub>ThinkRail is the agentic IDE that gets better every time you use it.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>2 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/JetBrains/thinkrail/graphs/contributors">#36</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/JetBrains/thinkrail/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+498 / −78</td>
+<td align="right">14</td>
+<td align="right">8,628 ★ · 570 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Prism-Shadow/penguin-harness">penguin-harness</a></strong> · <a href="https://github.com/Prism-Shadow/penguin-harness/graphs/contributors">GitHub-listed contributor</a><br><sub>🐧 Self-Evolving Harness OS for RSI.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Prism-Shadow/penguin-harness/graphs/contributors">#22</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/Prism-Shadow/penguin-harness/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+88 / −12</td>
+<td align="right">8</td>
+<td align="right">4,005 ★ · 406 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/doop-design/doop">doop</a></strong> · <a href="https://github.com/doop-design/doop/graphs/contributors">GitHub-listed contributor</a><br><sub>The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>2 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/doop-design/doop/graphs/contributors">#17</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/doop-design/doop/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+68 / −1</td>
+<td align="right">5</td>
+<td align="right">2,848 ★ · 370 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/fabiocaccamo/python-benedict">python-benedict</a></strong> · <a href="https://github.com/fabiocaccamo/python-benedict/graphs/contributors">GitHub-listed contributor</a><br><sub>📘 dict subclass with keylist/keypath support, built-in I/O operations (base64, csv, html, ini, json, pickle, plist, query-string, toml, xls…</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>2 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/fabiocaccamo/python-benedict/graphs/contributors">#14</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/fabiocaccamo/python-benedict/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+31 / −0</td>
+<td align="right">4</td>
+<td align="right">1,606 ★ · 86 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Luo-Yihang/Mundo">Mundo</a></strong> · <a href="https://github.com/Luo-Yihang/Mundo/graphs/contributors">GitHub-listed contributor</a><br><sub>Mundo: Towards Customizable World Models.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/Luo-Yihang/Mundo/graphs/contributors">#2</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/Luo-Yihang/Mundo/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+11 / −0</td>
+<td align="right">2</td>
+<td align="right">446 ★ · 25 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/antchfx/jsonquery">jsonquery</a></strong> · <a href="https://github.com/antchfx/jsonquery/graphs/contributors">GitHub-listed contributor</a><br><sub>JSON xpath query for Go. Golang XPath query for JSON query.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>2 of 2 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/antchfx/jsonquery/graphs/contributors">#4</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/antchfx/jsonquery/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">2</a></td>
+<td align="right">+83 / −2</td>
+<td align="right">4</td>
+<td align="right">277 ★ · 37 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/EL4CTEO/fast-anything">fast-anything</a></strong> · <a href="https://github.com/EL4CTEO/fast-anything/graphs/contributors">GitHub-listed contributor</a><br><sub>Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding age…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/EL4CTEO/fast-anything/graphs/contributors">#13</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/EL4CTEO/fast-anything/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+39 / −1</td>
+<td align="right">2</td>
+<td align="right">7,935 ★ · 633 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/github-community-projects/safe-settings">safe-settings</a></strong> · <a href="https://github.com/github-community-projects/safe-settings/graphs/contributors">GitHub-listed contributor</a><br><sub>Open-source software.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/github-community-projects/safe-settings/graphs/contributors">#43</a></td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/github-community-projects/safe-settings/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+97 / −19</td>
+<td align="right">2</td>
+<td align="right">948 ★ · 243 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/AstrBotDevs/AstrBot">AstrBot</a></strong> · <a href="https://github.com/AstrBotDevs/AstrBot/graphs/contributors">GitHub-listed contributor</a><br><sub>AI Agent Assistant &amp; development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/AstrBotDevs/AstrBot/graphs/contributors">#410</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+1 / −1</td>
+<td align="right">1</td>
+<td align="right">48,592 ★ · 3,849 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/sgl-project/sglang">sglang</a></strong> · <a href="https://github.com/sgl-project/sglang/commits?author=rudycelekli">Default-branch commit verified</a><br><sub>SGLang is a high-performance serving framework for large language models and multimodal models.</sub></td>
+<td align="left"><strong>Product capability</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right">—</td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/sgl-project/sglang/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+15 / −1</td>
+<td align="right">2</td>
+<td align="right">40,017 ★ · 11,750 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/xerj-org/xerj">xerj</a></strong> · <a href="https://github.com/xerj-org/xerj/graphs/contributors">GitHub-listed contributor</a><br><sub>AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybr…</sub></td>
+<td align="left"><strong>Product capability</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/xerj-org/xerj/graphs/contributors">#194</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/xerj-org/xerj/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+2 / −1</td>
+<td align="right">1</td>
+<td align="right">27,572 ★ · 1,352 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/benbjohnson/litestream">litestream</a></strong> · <a href="https://github.com/benbjohnson/litestream/graphs/contributors">GitHub-listed contributor</a><br><sub>Streaming replication for SQLite.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/benbjohnson/litestream/graphs/contributors">#53</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/benbjohnson/litestream/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+83 / −2</td>
+<td align="right">2</td>
+<td align="right">14,821 ★ · 475 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/max-sixty/worktrunk">worktrunk</a></strong> · <a href="https://github.com/max-sixty/worktrunk/graphs/contributors">GitHub-listed contributor</a><br><sub>Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/max-sixty/worktrunk/graphs/contributors">#31</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/max-sixty/worktrunk/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+39 / −2</td>
+<td align="right">2</td>
+<td align="right">13,083 ★ · 539 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/go-resty/resty">resty</a></strong> · <a href="https://github.com/go-resty/resty/graphs/contributors">GitHub-listed contributor</a><br><sub>Simple HTTP, REST, and SSE client library for Go.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/go-resty/resty/graphs/contributors">#58</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/go-resty/resty/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+38 / −0</td>
+<td align="right">2</td>
+<td align="right">11,835 ★ · 849 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/harbor-framework/harbor">harbor</a></strong> · <a href="https://github.com/harbor-framework/harbor/graphs/contributors">GitHub-listed contributor</a><br><sub>Framework for evaluating and improving agents.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/harbor-framework/harbor/graphs/contributors">#235</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/harbor-framework/harbor/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+8 / −0</td>
+<td align="right">2</td>
+<td align="right">8,223 ★ · 2,475 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/kenn-io/agentsview">agentsview</a></strong> · <a href="https://github.com/kenn-io/agentsview/graphs/contributors">GitHub-listed contributor</a><br><sub>Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other ag…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/kenn-io/agentsview/graphs/contributors">#90</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/kenn-io/agentsview/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+294 / −24</td>
+<td align="right">5</td>
+<td align="right">6,745 ★ · 653 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/areal-project/AReaL">AReaL</a></strong> · <a href="https://github.com/areal-project/AReaL/graphs/contributors">GitHub-listed contributor</a><br><sub>The RL Bridge for LLM-based Agent Applications. Made Simple &amp; Flexible.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/areal-project/AReaL/graphs/contributors">#127</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/areal-project/AReaL/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+47 / −10</td>
+<td align="right">3</td>
+<td align="right">5,978 ★ · 702 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/orestbida/cookieconsent">cookieconsent</a></strong> · <a href="https://github.com/orestbida/cookieconsent/graphs/contributors">GitHub-listed contributor</a><br><sub>🍪 Simple cross-browser cookie-consent plugin written in vanilla js.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/orestbida/cookieconsent/graphs/contributors">#25</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/orestbida/cookieconsent/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+76 / −2</td>
+<td align="right">2</td>
+<td align="right">5,819 ★ · 514 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/SaladDay/cc-switch-cli">cc-switch-cli</a></strong> · <a href="https://github.com/SaladDay/cc-switch-cli/graphs/contributors">GitHub-listed contributor</a><br><sub>⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex &amp; Gemini CLI.</sub></td>
+<td align="left"><strong>Agent infrastructure</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/SaladDay/cc-switch-cli/graphs/contributors">#55</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/SaladDay/cc-switch-cli/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+29 / −18</td>
+<td align="right">3</td>
+<td align="right">5,727 ★ · 408 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/lightseekorg/tokenspeed">tokenspeed</a></strong> · <a href="https://github.com/lightseekorg/tokenspeed/graphs/contributors">GitHub-listed contributor</a><br><sub>TokenSpeed is a speed-of-light LLM inference engine.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/lightseekorg/tokenspeed/graphs/contributors">#112</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/lightseekorg/tokenspeed/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+102 / −3</td>
+<td align="right">2</td>
+<td align="right">3,075 ★ · 454 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/yutto-dev/yutto">yutto</a></strong> · <a href="https://github.com/yutto-dev/yutto/graphs/contributors">GitHub-listed contributor</a><br><sub>🧊 一个可爱且任性的 B 站视频下载器.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/yutto-dev/yutto/graphs/contributors">#23</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/yutto-dev/yutto/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+5 / −5</td>
+<td align="right">1</td>
+<td align="right">2,216 ★ · 193 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/jaredwray/cacheable">cacheable</a></strong> · <a href="https://github.com/jaredwray/cacheable/graphs/contributors">GitHub-listed contributor</a><br><sub>a robust, scalable, and maintained set of caching packages.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/jaredwray/cacheable/graphs/contributors">#38</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/jaredwray/cacheable/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+19 / −2</td>
+<td align="right">2</td>
+<td align="right">2,014 ★ · 208 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/chunkhound/chunkhound">chunkhound</a></strong> · <a href="https://github.com/chunkhound/chunkhound/graphs/contributors">GitHub-listed contributor</a><br><sub>Enterprise-scale engineering research. On your laptop.</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/chunkhound/chunkhound/graphs/contributors">#74</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/chunkhound/chunkhound/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+45 / −1</td>
+<td align="right">2</td>
+<td align="right">1,477 ★ · 204 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/playcanvas/splat-transform">splat-transform</a></strong> · <a href="https://github.com/playcanvas/splat-transform/graphs/contributors">GitHub-listed contributor</a><br><sub>CLI tool and library for 3D Gaussian splat processing and conversion.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/playcanvas/splat-transform/graphs/contributors">#15</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/playcanvas/splat-transform/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+102 / −23</td>
+<td align="right">2</td>
+<td align="right">1,475 ★ · 188 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/antchfx/htmlquery">htmlquery</a></strong> · <a href="https://github.com/antchfx/htmlquery/graphs/contributors">GitHub-listed contributor</a><br><sub>htmlquery is golang XPath package for HTML query.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/antchfx/htmlquery/graphs/contributors">#13</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/antchfx/htmlquery/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+27 / −0</td>
+<td align="right">2</td>
+<td align="right">785 ★ · 85 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/mohit67890/imajev">imajev</a></strong> · <a href="https://github.com/mohit67890/imajev/graphs/contributors">GitHub-listed contributor</a><br><sub>Open Jev-style typed-decision model that also takes images: photo + app state + typed questions in, calibrated probabilities out, locally.</sub></td>
+<td align="left"><strong>Maintenance &amp; integration</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/mohit67890/imajev/graphs/contributors">#2</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/mohit67890/imajev/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+164 / −2</td>
+<td align="right">4</td>
+<td align="right">446 ★ · 50 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/reacher-z/HarnessBench">HarnessBench</a></strong> · <a href="https://github.com/reacher-z/HarnessBench/graphs/contributors">GitHub-listed contributor</a><br><sub>Benchmark for comparing agent harnesses on everyday online tasks — fixes the base model, varies the harness. Sister project of ClawBench, same scorin…</sub></td>
+<td align="left"><strong>Reliability &amp; correctness</strong><br><sub>1 of 1 merged PRs</sub></td>
+<td align="right"><a href="https://github.com/reacher-z/HarnessBench/graphs/contributors">#2</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/reacher-z/HarnessBench/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">1</a></td>
+<td align="right">+5 / −6</td>
+<td align="right">4</td>
+<td align="right">68 ★ · 6 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/debpalash/VoiceStudio">VoiceStudio</a></strong> · <a href="https://github.com/debpalash/VoiceStudio/graphs/contributors">GitHub-listed contributor</a><br><sub>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook…</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right"><a href="https://github.com/debpalash/VoiceStudio/graphs/contributors">#5</a></td>
+<td align="right">62</td>
+<td align="right"><a href="https://github.com/debpalash/VoiceStudio/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">130,207 ★ · 14,669 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/FareedKhan-dev/kimi-k3-in-c">kimi-k3-in-c</a></strong> · <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c/graphs/contributors">GitHub-listed contributor</a><br><sub>A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right"><a href="https://github.com/FareedKhan-dev/kimi-k3-in-c/graphs/contributors">#2</a></td>
+<td align="right">25</td>
+<td align="right"><a href="https://github.com/FareedKhan-dev/kimi-k3-in-c/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">13,395 ★ · 2,079 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Graphify-Labs/graphify">graphify</a></strong> · <a href="https://github.com/Graphify-Labs/graphify/graphs/contributors">GitHub-listed contributor</a><br><sub>Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex,…</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right"><a href="https://github.com/Graphify-Labs/graphify/graphs/contributors">#34</a></td>
+<td align="right">13</td>
+<td align="right"><a href="https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">162,681 ★ · 15,726 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/earthtojake/text-to-cad">text-to-cad</a></strong> · <a href="https://github.com/rudycelekli?tab=overview&amp;from=2026-10-01&amp;to=2026-10-31">GitHub graph verified</a><br><sub>Design physical products with AI.</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right">—</td>
+<td align="right">5</td>
+<td align="right"><a href="https://github.com/earthtojake/text-to-cad/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">29,070 ★ · 2,787 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/NousResearch/hermes-agent">hermes-agent</a></strong> · <a href="https://github.com/NousResearch/hermes-agent/commits?author=rudycelekli">Default-branch commit verified</a><br><sub>The agent that grows with you.</sub></td>
+<td align="left"><strong>Default-branch engineering</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right">—</td>
+<td align="right">4</td>
+<td align="right"><a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">274,470 ★ · 62,705 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/vercel-labs/agent-desktop">agent-desktop</a></strong> · <a href="https://github.com/rudycelekli?tab=overview&amp;from=2026-12-01&amp;to=2026-12-31">GitHub graph verified</a><br><sub>Computer use CLI for AI agents.</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right">—</td>
+<td align="right">4</td>
+<td align="right"><a href="https://github.com/vercel-labs/agent-desktop/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">29,289 ★ · 2,204 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/cursor/plugins">plugins</a></strong> · <a href="https://github.com/rudycelekli?tab=overview&amp;from=2026-10-01&amp;to=2026-10-31">GitHub graph verified</a><br><sub>Cursor plugin specification and official plugins.</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right">—</td>
+<td align="right">3</td>
+<td align="right"><a href="https://github.com/cursor/plugins/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">26,373 ★ · 3,013 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/openclaw/goplaces">goplaces</a></strong> · <a href="https://github.com/rudycelekli?tab=overview&amp;from=2026-10-01&amp;to=2026-10-31">GitHub graph verified</a><br><sub>Modern Google Places CLI in Go.</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right">—</td>
+<td align="right">3</td>
+<td align="right"><a href="https://github.com/openclaw/goplaces/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">269 ★ · 38 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/walidboulanouar/freefall">freefall</a></strong> · <a href="https://github.com/rudycelekli?tab=overview&amp;from=2026-12-01&amp;to=2026-12-31">GitHub graph verified</a><br><sub>The <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5984531293" data-permission-text="Title is private" data-url="https://github.com/rudycelekli/rudycelekli/issues/1" data-hovercard-type="pull_request" data-hovercard-url="/rudycelekli/rudycelekli/pull/1/hovercard" href="https://github.com/rudycelekli/rudycelekli/pull/1">#1</a> open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right">—</td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/walidboulanouar/freefall/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">32,891 ★ · 5,636 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/openclaw/mcporter">mcporter</a></strong> · <a href="https://github.com/rudycelekli?tab=overview&amp;from=2026-10-01&amp;to=2026-10-31">GitHub graph verified</a><br><sub>Call MCPs via TypeScript, masquerading as simple TypeScript API. Or package them as cli.</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right">—</td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/openclaw/mcporter/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">5,176 ★ · 374 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/steipete/poltergeist">poltergeist</a></strong> · <a href="https://github.com/rudycelekli?tab=overview&amp;from=2026-10-01&amp;to=2026-10-31">GitHub graph verified</a><br><sub>The ghost that keeps your builds fresh - Universal hot reload, file watcher and build automation for any language.</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right">—</td>
+<td align="right">2</td>
+<td align="right"><a href="https://github.com/steipete/poltergeist/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">451 ★ · 40 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/paperclipai/paperclip">paperclip</a></strong> · <a href="https://github.com/rudycelekli?tab=overview&amp;from=2026-11-01&amp;to=2026-11-30">GitHub graph verified</a><br><sub>The open-source app everyone uses to manage agents at work.</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right">—</td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">123,056 ★ · 20,563 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/Niko1221/Strata">Strata</a></strong> · <a href="https://github.com/Niko1221/Strata/graphs/contributors">GitHub-listed contributor</a><br><sub>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Appl…</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right"><a href="https://github.com/Niko1221/Strata/graphs/contributors">#360</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/Niko1221/Strata/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">66,220 ★ · 7,373 forks</td>
+</tr>
+<tr>
+<td align="left"><strong><a href="https://github.com/facelessuser/wcmatch">wcmatch</a></strong> · <a href="https://github.com/facelessuser/wcmatch/graphs/contributors">GitHub-listed contributor</a><br><sub>Wilcard File Name matching library.</sub></td>
+<td align="left"><strong>Repository contribution</strong><br><sub>GitHub commit attribution</sub></td>
+<td align="right"><a href="https://github.com/facelessuser/wcmatch/graphs/contributors">#20</a></td>
+<td align="right">1</td>
+<td align="right"><a href="https://github.com/facelessuser/wcmatch/pulls?q=is%3Apr+author%3Arudycelekli+is%3Amerged">0</a></td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">173 ★ · 43 forks</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto"><sub>Showing all 165 verified upstream projects · 38 qualifying owned public repositories tracked separately · <a href="https://rudycelekli.github.io/contributions.html" rel="nofollow">sortable explorer</a> · <a href="./data/contributions.json">machine-readable evidence</a></sub></p>
+<p dir="auto"><sub>Impact categories are deterministic dominant-intent signals from merged PR titles, not a substitute for code review. GitHub contributor rank is the API's one-based all-time ordering; unavailable rank is not treated as zero.</sub><br>
+<sub>Last verified 2026-12-19 UTC · visual + evidence refreshed every 30 minutes by <a href="./.github/workflows/refresh-contribution-stats.yml">GitHub Actions</a> · <a href="./data/contributions.json">machine-readable evidence</a></sub></p>
+
+
+<p dir="auto"><sub>Evidence snapshot: 2026-12-19 UTC. Private-work coverage through 2026-11-03. <a href="./data/refresh-health.json">Refresh status</a> · <a href="https://github.com/rudycelekli/rudycelekli/actions/workflows/refresh-contribution-stats.yml">Refresh runs</a></sub></p>
+
+<h2 dir="auto">Agentic Power over time</h2>
+<p dir="auto"><a href="https://heroforge-agentic-power.artful-fly-4358.chatgpt.site/" rel="nofollow">Agentic Power</a> compares modeled task-equivalent work with human direction. This rolling view covers the last 12 calendar months, using authored work in my own repositories and accepted public upstream contributions.</p>
+
+<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="./assets/agentic-power-profile.svg?model=3"><img src="./assets/agentic-power-profile.svg?model=3" width="100%" alt="Last twelve months of modeled Agentic Power: monthly HEH divided by two direction hours per elapsed day, with current month and incomplete coverage marked" style="max-width: 100%;"></a></p>
+<p dir="auto"><strong>Direction assumption: 2 hours a day, approximately 14 hours a week.</strong> A full 30-day month uses 60 hours; a 31-day month uses 62. The current month uses elapsed UTC dates only. The line is monthly AP, not cumulative AP.</p>
+<p dir="auto">Accepted PR work follows its attributed authored months, with explicitly counted creation-month fallbacks below. Later merges can backfill those work months. Owned default-branch commits follow their UTC authored dates; duplicate implementation commits are excluded across both lanes.</p>
+<details>
+<summary>Monthly inputs, coverage, and calculation method</summary>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th align="left">Work month</th>
+<th align="right">Accepted PRs with work</th>
+<th align="right">Own commits, public / private</th>
+<th align="right">Modeled HEH</th>
+<th align="right">Direction h</th>
+<th align="right">AP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">2026-01</td>
+<td align="right">0</td>
+<td align="right">0 / 53</td>
+<td align="right">48.50</td>
+<td align="right">62</td>
+<td align="right">0.78×</td>
+</tr>
+<tr>
+<td align="left">2026-02</td>
+<td align="right">0</td>
+<td align="right">0 / 191</td>
+<td align="right">102.50</td>
+<td align="right">56</td>
+<td align="right">1.83×</td>
+</tr>
+<tr>
+<td align="left">2026-03</td>
+<td align="right">0</td>
+<td align="right">24 / 321</td>
+<td align="right">185.50</td>
+<td align="right">62</td>
+<td align="right">2.99×</td>
+</tr>
+<tr>
+<td align="left">2026-04</td>
+<td align="right">0</td>
+<td align="right">0 / 731</td>
+<td align="right">506.00</td>
+<td align="right">60</td>
+<td align="right">8.43×</td>
+</tr>
+<tr>
+<td align="left">2026-05</td>
+<td align="right">0</td>
+<td align="right">3 / 392</td>
+<td align="right">507.50</td>
+<td align="right">62</td>
+<td align="right">8.19×</td>
+</tr>
+<tr>
+<td align="left">2026-06</td>
+<td align="right">0</td>
+<td align="right">161 / 925</td>
+<td align="right">893.25</td>
+<td align="right">60</td>
+<td align="right">14.89×</td>
+</tr>
+<tr>
+<td align="left">2026-07</td>
+<td align="right">0</td>
+<td align="right">0 / 839</td>
+<td align="right">788.75</td>
+<td align="right">62</td>
+<td align="right">12.72×</td>
+</tr>
+<tr>
+<td align="left">2026-08</td>
+<td align="right">0</td>
+<td align="right">62 / 1,227</td>
+<td align="right">1,875.75</td>
+<td align="right">62</td>
+<td align="right">30.25×</td>
+</tr>
+<tr>
+<td align="left">2026-09</td>
+<td align="right">410</td>
+<td align="right">141 / 1,574</td>
+<td align="right">5,840.69</td>
+<td align="right">60</td>
+<td align="right">97.34×</td>
+</tr>
+<tr>
+<td align="left">2026-10</td>
+<td align="right">3,224</td>
+<td align="right">433 / 1,316</td>
+<td align="right">34,361.52</td>
+<td align="right">62</td>
+<td align="right">554.22×</td>
+</tr>
+<tr>
+<td align="left">2026-11 (partial evidence)</td>
+<td align="right">623</td>
+<td align="right">221 / 419</td>
+<td align="right">5,771.02</td>
+<td align="right">60</td>
+<td align="right">96.18×</td>
+</tr>
+<tr>
+<td align="left">2026-12 (partial month) (partial evidence)</td>
+<td align="right">268</td>
+<td align="right">594 / 0</td>
+<td align="right">2,743.01</td>
+<td align="right">38</td>
+<td align="right">72.18×</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Public owned-repository evidence through <strong>2026-12-19</strong>; private owned-repository evidence through <strong>2026-11-03</strong>. A missing or stale private refresh is marked per month, not filled with zeros or interpolated from an old monthly aggregate.</p>
+<p dir="auto">Public PR timing fallback: <strong>18 PRs</strong> use their creation month because no attributed non-merge commit timeline is available. Other PRs are allocated in proportion to attributed commit counts in each UTC month; each PR's estimated hours are computed once and conserved across those allocations.</p>
+<p dir="auto">HEH is estimated task-equivalent effort: PR-title categories and change statistics for accepted upstream work, and conventional-title classes for owned default-branch commits. Authorship dates are attribution evidence, not a timesheet. Owned default-branch presence is an acceptance proxy, not independent maintainer review. These models do not establish measured labor, time saved, or downstream impact.</p>
+<p dir="auto">Reuse excluded: 552 repeated public-PR commit entries and 0 owned commits already covered by PR work. The first accepted PR receives implementation credit; later PR estimates count only the proportion of newly credited implementation commits, with no additional integration-effort estimate.</p>
+<p dir="auto">The 12-month AP is total modeled HEH divided by total assumed direction hours, not an average of the monthly multipliers. When coverage is incomplete, the aggregate is labeled recorded-work only, not an account-wide total. The model rolls forward automatically; new activity does not rescale other months. Historical evidence corrections and later acceptance can revise the affected work months.</p>
+<p dir="auto">Private repository names, raw commit SHAs, exact dates, URLs, code, and commit text stay private. One-way commit digests support deduplication against public PRs. The scope is personally owned non-fork repositories plus public upstream contributions; employer/client organization repositories, forks, the profile repository, and explicit authorship exceptions are excluded.</p>
+<p dir="auto"><a href="https://heroforge-agentic-power.artful-fly-4358.chatgpt.site/" rel="nofollow">Framework and attribution</a> · <a href="./docs/agentic-power.md">Method</a> · <a href="./data/agentic-power.json">Monthly calculations</a> · <a href="./data/owned-repository-work.json">Redacted owned-work receipts</a> · <a href="./data/public-pr-work-timing.json">Public PR commit timelines</a> · <a href="https://rudycelekli.github.io/contributions.html" rel="nofollow">Evidence explorer</a></p>
+</details>
+
+<h2 dir="auto">Operating principles</h2>
+<pre lang="text" class="notranslate"><code class="notranslate">Direct       goals, constraints, acceptance criteria, escalation
+Orchestrate  models, agents, tools, memory, and bounded loops
+Verify       receipts, replay, tests, independent challenge
+Improve      measured failure becomes a better next run
+</code></pre>
+<ul dir="auto">
+<li><strong>Can we trust the record?</strong> Proof-bound execution evidence.</li>
+<li><strong>Can we trust the score?</strong> Adversarial evaluator stress testing.</li>
+<li><strong>Can we reproduce the result?</strong> Deterministic replay and committed artifacts.</li>
+<li><strong>Can an agent remember?</strong> Regression memory before another change reaches history.</li>
+</ul>
+<p dir="auto">The standard is not that an AI system sounds convincing. It is that the system can show its work without asking you to trust the system.</p>
+<h2 dir="auto">Building the human layer</h2>
+<p dir="auto">I lead <a href="https://charlotte.aitinkerers.org/" rel="nofollow"><strong>AI Tinkerers Charlotte</strong></a>, a demo-first room for people shipping real AI systems, and serve as <a href="https://agentics.org/leadership/" rel="nofollow"><strong>Regional Ambassador for the Agentics Foundation</strong></a>, connecting builders working on practical agentic AI.</p>
+<hr>
+<div align="center" dir="auto">
+<h3 dir="auto">Building AI that can survive contact with reality.</h3>
+<p dir="auto"><a href="https://www.linkedin.com/in/rudymizrahi/" rel="nofollow"><strong>Connect on LinkedIn →</strong></a>    <a href="https://www.gradiahq.com" rel="nofollow"><strong>Explore Gradia →</strong></a>    <a href="https://rudycelekli.github.io/contributions.html" rel="nofollow"><strong>Inspect the evidence →</strong></a>    <a href="https://orcid.org/0009-0000-7043-3766" rel="nofollow"><strong>Research record →</strong></a></p>
+<p dir="auto"><sub>Based in Charlotte · working in public · claims stay attached to evidence</sub></p>
+</div></body></html>
