@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https: data:; style-src 'unsafe-inline'"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="https://raw.githubusercontent.com/nixnoesis/nixnoesis/HEAD/" target="_blank"><style>
+body{margin:0;padding:28px 36px 40px;background:#0d1117;color:#e6edf3;font:15px/1.6 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;word-wrap:break-word}
+a{color:#4493f8}img,video{max-width:100%}h1,h2{border-bottom:1px solid #3d444d;padding-bottom:.3em}
+h1,h2,h3,h4{margin:1.2em 0 .6em}table{border-collapse:collapse;display:block;overflow:auto}
+td,th{border:1px solid #3d444d;padding:6px 13px}pre{background:#151b23;padding:14px;overflow:auto;border-radius:6px}
+code{background:#656c7633;padding:.15em .35em;border-radius:6px;font-size:90%}pre code{background:none;padding:0}
+blockquote{margin:0;padding:0 1em;color:#9198a1;border-left:.25em solid #3d444d}hr{border:0;border-top:1px solid #3d444d}
+img,video,svg,iframe{height:auto}pre,code{max-width:100%}*{box-sizing:border-box}
+@media(max-width:700px){body{padding:16px 14px 28px;font-size:14px}h1{font-size:1.6em}h2{font-size:1.3em}
+table,td,th{max-width:100%}td,th{padding:4px 8px}[width]{max-width:100%}}
+</style></head><body><h1 dir="auto">Nix</h1>
+<p dir="auto">I look for gaps between what scientific software, datasets, and benchmarks claim to measure and what they actually compute, and contribute fixes upstream where I can.</p>
+<h2 dir="auto">Selected contributions</h2>
+<ul dir="auto">
+<li>
+<p dir="auto"><strong>Concepticon</strong> — Corrected a concept relation whose target ID pointed to HOW instead of MISTAKE (<a href="https://github.com/concepticon/concepticon-data/pull/1561" data-hovercard-type="pull_request" data-hovercard-url="/concepticon/concepticon-data/pull/1561/hovercard">#1561</a>). Proposed and, with the maintainer's encouragement, added an ID–gloss consistency check to pyconcepticon to detect this class of error automatically (<a href="https://github.com/concepticon/pyconcepticon/pull/51" data-hovercard-type="pull_request" data-hovercard-url="/concepticon/pyconcepticon/pull/51/hovercard">#51</a>). Both merged.</p>
+</li>
+<li>
+<p dir="auto"><strong>IEANTN</strong> (Explicit Analytic Number Theory Network) — Designated an existing Lean-verified proof contributed by another author as the justification for a conclusion that had rested on a numerical computation (<a href="https://github.com/teorth/IEANTN/pull/321" data-hovercard-type="pull_request" data-hovercard-url="/teorth/IEANTN/pull/321/hovercard">#321</a>). Merged.</p>
+</li>
+<li>
+<p dir="auto"><strong>last30days</strong> — Fixed cross-brand misattribution of Trustpilot review evidence caused by Unicode normalization collisions, with regression tests (<a href="https://github.com/mvanhorn/last30days-skill/pull/1773" data-hovercard-type="pull_request" data-hovercard-url="/mvanhorn/last30days-skill/pull/1773/hovercard">#1773</a>). Merged.</p>
+</li>
+<li>
+<p dir="auto"><strong>mir_eval</strong> — Reported a reproducible case where the Average Overlap Ratio is negative for matched notes that do not overlap, outside its documented range of [0, 1] (<a href="https://github.com/mir-evaluation/mir_eval/issues/448" data-hovercard-type="issue" data-hovercard-url="/mir-evaluation/mir_eval/issues/448/hovercard">Open issue #448</a>).</p>
+</li>
+</ul>
+<h2 dir="auto">Research artifacts</h2>
+<p dir="auto"><strong>Optimization–evaluation consistency in a quantum TSP benchmark</strong></p>
+<p dir="auto">In the MBF–QUARK TSP workflow, the D-Wave branch optimizes a closed tour using a QUBO but scores an open path, allowing two rotations of the same tour to receive different scores. The experiments used a classical simulated annealer.</p>
+<p dir="auto"><a href="https://doi.org/10.5281/zenodo.25084128" rel="nofollow">Zenodo DOI</a> · <a href="https://github.com/QUARK-framework/QUARK-plugin-tsp/issues/2" data-hovercard-type="issue" data-hovercard-url="/QUARK-framework/QUARK-plugin-tsp/issues/2/hovercard">Issue #2</a></p>
+<p dir="auto"><strong>Weight-space retrieval in Theta under matched structure</strong></p>
+<p dir="auto">A six-checkpoint pilot with Theta-200M examining whether exact model-type retrieval survives weight reinitialization or shuffling when tensor structure is held fixed, alongside an analysis of the sampling assumptions underlying the reported chance baseline.</p>
+<p dir="auto"><a href="https://doi.org/10.5281/zenodo.25059915" rel="nofollow">Zenodo DOI</a> · <a href="https://github.com/Nixnoesis/theta-b1p-retrieval-study/releases/tag/v1.0.0">Research artifact</a> · <a href="https://github.com/weightspacelabs/theta/issues/12" data-hovercard-type="issue" data-hovercard-url="/weightspacelabs/theta/issues/12/hovercard">Issue #12</a> · <a href="https://github.com/weightspacelabs/theta/issues/13" data-hovercard-type="issue" data-hovercard-url="/weightspacelabs/theta/issues/13/hovercard">Issue #13</a></p>
+<p dir="auto">These artifacts include experimental configurations, recorded results, and materials for reproduction.</p>
+<p dir="auto"><em>AI assistance was utilized.</em></p></body></html>

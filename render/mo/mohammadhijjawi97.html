@@ -1,0 +1,186 @@
+<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https: data:; style-src 'unsafe-inline'"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="https://raw.githubusercontent.com/mohammadhijjawi97/mohammadhijjawi97/HEAD/" target="_blank"><style>
+body{margin:0;padding:28px 36px 40px;background:#0d1117;color:#e6edf3;font:15px/1.6 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;word-wrap:break-word}
+a{color:#4493f8}img,video{max-width:100%}h1,h2{border-bottom:1px solid #3d444d;padding-bottom:.3em}
+h1,h2,h3,h4{margin:1.2em 0 .6em}table{border-collapse:collapse;display:block;overflow:auto}
+td,th{border:1px solid #3d444d;padding:6px 13px}pre{background:#151b23;padding:14px;overflow:auto;border-radius:6px}
+code{background:#656c7633;padding:.15em .35em;border-radius:6px;font-size:90%}pre code{background:none;padding:0}
+blockquote{margin:0;padding:0 1em;color:#9198a1;border-left:.25em solid #3d444d}hr{border:0;border-top:1px solid #3d444d}
+img,video,svg,iframe{height:auto}pre,code{max-width:100%}*{box-sizing:border-box}
+@media(max-width:700px){body{padding:16px 14px 28px;font-size:14px}h1{font-size:1.6em}h2{font-size:1.3em}
+table,td,th{max-width:100%}td,th{padding:4px 8px}[width]{max-width:100%}}
+</style></head><body><h1 dir="auto">Mohammad A. T. Hijjawi</h1>
+<p dir="auto"><strong>Senior AI Engineer</strong> · agentic systems, LLM architecture, applied NLP</p>
+<p dir="auto">London · <a href="https://www.linkedin.com/in/mohammadhijjawi" rel="nofollow">LinkedIn</a> · <a href="https://orcid.org/0009-0001-3199-7769" rel="nofollow">ORCID</a> · <a href="mailto:mohammad.hijjawi1997@gmail.com">mohammad.hijjawi1997@gmail.com</a></p>
+<p dir="auto">I design, build and deploy AI systems end to end: data pipelines, model work, multi-agent orchestration, retrieval, evaluation, and production serving on Google Cloud Run and AWS.</p>
+<p dir="auto">My core specialism is <strong>agentic AI</strong>: LangGraph state machines and checkpointers, MCP tool layers, retrieval-augmented generation, guardrails as architecture, human-in-the-loop interrupts, and the evaluation harnesses that make an agent defensible in production. I have shipped a six-agent enterprise assistant to Cloud Run and re-delivered it air-gapped on-premise.</p>
+<p dir="auto"><strong>Open to Senior AI Engineer, Applied AI and ML Engineering roles</strong> · London or remote · <a href="mailto:mohammad.hijjawi1997@gmail.com">mohammad.hijjawi1997@gmail.com</a></p>
+<h2 dir="auto">What I bring to a team</h2>
+<ul dir="auto">
+<li><strong>AI systems that reach production.</strong> Agents, retrieval, evaluation and serving, delivered end to end and deployed on Cloud Run, AWS and air-gapped on-premise.</li>
+<li><strong>Fast, careful work in codebases I did not write.</strong> 320+ merged pull requests across 75+ open-source AI/ML projects, each one reviewed and accepted by that project's maintainers, including vLLM, NVIDIA TensorRT-LLM, Hugging Face, Ray, Ultralytics and Langflow.</li>
+<li><strong>Engineering discipline.</strong> I find the root cause, keep the diff small, and add a regression test that fails before the fix and passes after. I work inside each team's CI, linters, changelog and review process, and respond to review quickly.</li>
+<li><strong>Measurement before claims.</strong> Evaluation harnesses, baselines and statistics, from production agents to two accepted EMNLP 2026 papers.</li>
+<li><strong>Raising the level of the people around me.</strong> Architecture and code review for 130+ engineers building LLM, RAG and agent systems.</li>
+</ul>
+<hr>
+<h2 dir="auto">Building in the open: since-cutoff</h2>
+<p dir="auto"><a href="https://github.com/MohammadHijjawi97/since-cutoff"><img src="https://raw.githubusercontent.com/MohammadHijjawi97/since-cutoff/main/docs/img/logo.svg" width="56" align="left" alt="since-cutoff logo" style="max-width: 100%;"></a></p>
+<p dir="auto"><strong><a href="https://github.com/MohammadHijjawi97/since-cutoff">since-cutoff</a></strong> finds which of your exact dependency versions your coding model writes wrong, and fixes them with short AGENTS.md notes that a type checker verifies. It turns the idea behind our EMNLP 2026 temporal-isolation paper (what a model knows about the world after its cutoff) into a tool for real code.</p>
+<ul dir="auto">
+<li><strong>The problem, measured across vendors:</strong> of 36 widely used Python AI libraries, even a model trained up to June 2026 predates a public API break in 20; for early-2025 models it is 33. <a href="https://mohammadhijjawi97.github.io/since-cutoff/ai-stack.html" rel="nofollow">Results for 21 models from 8 vendors</a>.</li>
+<li><strong>The fix, measured per project:</strong> on a sample project, 8 type-checked notes took Claude Haiku 4.5 from 14% to 57% correct on held-out tasks (one project, measured with 0.1.0); 0.3.0 adds the statistics and baseline comparisons to check such results on your own code.</li>
+<li><strong>Where it runs:</strong> CLI (<code class="notranslate">uvx since-cutoff scan</code>), an MCP server in the official MCP Registry, a Claude Code plugin, a GitHub Action and a pre-commit hook. Python, MIT, documented in English, Chinese, Spanish and French.</li>
+</ul>
+<hr>
+<h2 dir="auto">Open-source contributions</h2>
+<p dir="auto"><strong>320+ merged pull requests across 75+ open-source AI/ML projects</strong> (as of 31 October 2026), almost all bug fixes with regression tests. Credited by name in 40+ release notes, including Roboflow, Haystack, Ultralytics, Langflow, Unsloth, AnythingLLM, Prefect and xinference.</p>
+<p dir="auto">Most merged: <a href="https://github.com/ultralytics/ultralytics">Ultralytics</a> (21) · <a href="https://github.com/kornia/kornia">Kornia</a> (20) · <a href="https://github.com/roboflow/supervision">Roboflow Supervision</a> (15) · <a href="https://github.com/mnfst/llm-gateway">llm-gateway</a> (15) · <a href="https://github.com/HKUDS/DeepTutor">DeepTutor</a> (11) · <a href="https://github.com/obss/sahi">SAHI</a> (11) · <a href="https://github.com/mindee/doctr">doctr</a> (10) · <a href="https://github.com/MODSetter/SurfSense">SurfSense</a> (9) · <a href="https://github.com/xorbitsai/inference">xinference</a> (9) · <a href="https://github.com/unslothai/unsloth">Unsloth</a> (8)</p>
+<h3 dir="auto">Selected merged pull requests</h3>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Project</th>
+<th>Stars</th>
+<th>What I fixed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/langflow-ai/langflow">Langflow</a></td>
+<td>156K</td>
+<td>Numeric matching in the Filter equals operators and markdown tables in Text to DataFrame (<a href="https://github.com/langflow-ai/langflow/pull/15486" data-hovercard-type="pull_request" data-hovercard-url="/langflow-ai/langflow/pull/15486/hovercard">#15486</a>, <a href="https://github.com/langflow-ai/langflow/pull/15485" data-hovercard-type="pull_request" data-hovercard-url="/langflow-ai/langflow/pull/15485/hovercard">#15485</a>), shipped in <a href="https://github.com/langflow-ai/langflow/releases/tag/v1.12.5">1.12.5</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/microsoft/generative-ai-for-beginners">Microsoft Generative AI for Beginners</a></td>
+<td>123K</td>
+<td>Lesson 15 RAG chatbot was not sending the retrieved context to the model (<a href="https://github.com/microsoft/generative-ai-for-beginners/pull/1401" data-hovercard-type="pull_request" data-hovercard-url="/microsoft/generative-ai-for-beginners/pull/1401/hovercard">#1401</a>)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/rasbt/LLMs-from-scratch">LLMs-from-scratch</a> (Sebastian Raschka)</td>
+<td>108K</td>
+<td>Wrong pairs and removals in the near-duplicate finder for empty values (<a href="https://github.com/rasbt/LLMs-from-scratch/pull/1100" data-hovercard-type="pull_request" data-hovercard-url="/rasbt/LLMs-from-scratch/pull/1100/hovercard">#1100</a>)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/vllm-project/vllm">vLLM</a></td>
+<td>96K</td>
+<td>Logprobs missing from Cohere Chat v2 responses (<a href="https://github.com/vllm-project/vllm/pull/59072" data-hovercard-type="pull_request" data-hovercard-url="/vllm-project/vllm/pull/59072/hovercard">#59072</a>)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/unslothai/unsloth">Unsloth</a></td>
+<td>79K</td>
+<td>Studio: Deep Research hand-off, SKILL.md loading, Gemma tool-call values, training-loss display (<a href="https://github.com/unslothai/unsloth/pull/11923" data-hovercard-type="pull_request" data-hovercard-url="/unslothai/unsloth/pull/11923/hovercard">#11923</a> and 7 more)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/docling-project/docling">Docling</a></td>
+<td>70K</td>
+<td>PowerPoint list nesting and numbering, Word heading levels, JATS citations (<a href="https://github.com/docling-project/docling/pull/4397" data-hovercard-type="pull_request" data-hovercard-url="/docling-project/docling/pull/4397/hovercard">#4397</a> and 4 more)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/ultralytics/ultralytics">Ultralytics YOLO</a></td>
+<td>63K</td>
+<td>Classification auto-split leaking validation images into training (<a href="https://github.com/ultralytics/ultralytics/pull/26387" data-hovercard-type="pull_request" data-hovercard-url="/ultralytics/ultralytics/pull/26387/hovercard">#26387</a>), Analytics charts, export options, dataset converters (21 merged)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/roboflow/supervision">Roboflow Supervision</a></td>
+<td>51K</td>
+<td>Video reading past an unreliable frame count (<a href="https://github.com/roboflow/supervision/pull/2672" data-hovercard-type="pull_request" data-hovercard-url="/roboflow/supervision/pull/2672/hovercard">#2672</a>), Florence-2 polygon merging, dataset export (15 merged)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/ray-project/ray">Ray</a></td>
+<td>44K</td>
+<td>Ray Tune acting on stale decisions after a trial is paused mid-batch (<a href="https://github.com/ray-project/ray/pull/66516" data-hovercard-type="pull_request" data-hovercard-url="/ray-project/ray/pull/66516/hovercard">#66516</a>)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/huggingface/lerobot">Hugging Face LeRobot</a></td>
+<td>29K</td>
+<td>Dataset statistics ignoring the requested quantiles (<a href="https://github.com/huggingface/lerobot/pull/4796" data-hovercard-type="pull_request" data-hovercard-url="/huggingface/lerobot/pull/4796/hovercard">#4796</a>)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/onnx/onnx">ONNX</a></td>
+<td>22K</td>
+<td>String keys in <code class="notranslate">numpy_helper.from_dict</code> (<a href="https://github.com/onnx/onnx/pull/8500" data-hovercard-type="pull_request" data-hovercard-url="/onnx/onnx/pull/8500/hovercard">#8500</a>)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/huggingface/sentence-transformers">Hugging Face sentence-transformers</a></td>
+<td>19K</td>
+<td><code class="notranslate">semantic_search</code>, <code class="notranslate">community_detection</code> and <code class="notranslate">normalize_embeddings</code> crashes on common inputs (<a href="https://github.com/huggingface/sentence-transformers/pull/4064" data-hovercard-type="pull_request" data-hovercard-url="/huggingface/sentence-transformers/pull/4064/hovercard">#4064</a> and 2 more)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/NVIDIA/TensorRT-LLM">NVIDIA TensorRT-LLM</a></td>
+<td>15K</td>
+<td>Kimi K2 tool-call parser on hyphenated function names (<a href="https://github.com/NVIDIA/TensorRT-LLM/pull/19758" data-hovercard-type="pull_request" data-hovercard-url="/NVIDIA/TensorRT-LLM/pull/19758/hovercard">#19758</a>)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/kornia/kornia">Kornia</a></td>
+<td>11K</td>
+<td>Finite gradients past a singular matrix (<a href="https://github.com/kornia/kornia/pull/5459" data-hovercard-type="pull_request" data-hovercard-url="/kornia/kornia/pull/5459/hovercard">#5459</a>), epipolar and homography geometry fixes (20 merged)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/EleutherAI/gpt-neox">EleutherAI GPT-NeoX</a></td>
+<td>7K</td>
+<td>Cosine learning-rate schedule climbing back up after <code class="notranslate">lr_decay_iters</code> (<a href="https://github.com/EleutherAI/gpt-neox/pull/1438" data-hovercard-type="pull_request" data-hovercard-url="/EleutherAI/gpt-neox/pull/1438/hovercard">#1438</a>)</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">Also merged in Haystack, Prefect, statsmodels, Genesis, InvokeAI, Feast, darts, lancedb, ESPnet, FunASR, txtai, open_clip, Gymnasium, AnythingLLM, private-gpt and others.</p>
+<p dir="auto"><a href="https://github.com/search?q=author%3AMohammadHijjawi97+is%3Apr+is%3Amerged&amp;type=pullrequests">All merged pull requests</a></p>
+<hr>
+<h2 dir="auto">Now</h2>
+<ul dir="auto">
+<li><strong>AI Instructor and Engineering Mentor</strong>, Multiverse, London. Hands-on architecture and code review with 130+ engineers building LLM, RAG and agent systems inside their own organisations.</li>
+<li><strong>Instructor</strong>, Great Learning, with Johns Hopkins University and UT Austin. Designed the reference implementations for a 14-week agentic AI programme: LangGraph agentic RAG, MCP-native ReAct agents, red-teaming, multi-agent systems, HITL workflows and evaluation.</li>
+</ul>
+<p dir="auto">Previously Data Scientist at EMCOR UK (now OCS). Senior Machine Learning Engineer at Ideas Beyond Borders (Bayt Al Hikma NLP ranking; content from that programme has been read 500 million+ times).</p>
+<hr>
+<h2 dir="auto">Selected systems</h2>
+<p dir="auto"><strong>Insurance claims graph.</strong> Orchestrator, specialised A2A worker agents, aggregator, critic and verdict nodes. Policy and document tooling from two FastMCP servers over streamable HTTP, with per-node checks and a full audit trail per claim.</p>
+<p dir="auto"><strong>Sentinel Finance.</strong> ReAct agent over five MCP tools (market data, news, sentiment, private-document RAG) with dual input/output guardrails, per-claim source attribution and an audit log.</p>
+<p dir="auto"><strong>Returns and refunds agent.</strong> Red-teamed an unguarded action-taking agent (prompt injection, PII exfiltration, tool poisoning, over-refund), then rebuilt safety as graph architecture: guardrail nodes, DeBERTa-v3, Detoxify, Presidio and server-side caps.</p>
+<p dir="auto"><strong>Clinical data assistant.</strong> Natural-language SQL with LangGraph interrupts: safe reads auto-execute, writes pause for human approval, unsafe queries are rejected, state is checkpointed across the interrupt.</p>
+<p dir="auto"><strong>SCREENDEX.</strong> Text-first OCR and keyframe index replacing raw video frames. Cut multimodal input cost by 75.6% on one frontier model and 82.8% on another at comparable accuracy, with a frozen evaluation harness (EMNLP 2026 Industry Track).</p>
+<hr>
+<h2 dir="auto">Research</h2>
+<ul dir="auto">
+<li><em><em>EMNLP 2026, Main Conference (CORE A</em>)</em>*, accepted. <em>What Does a Language Model Know If It Has Never Seen the Future? Temporal Isolation as a Natural Experiment in Knowledge Attribution.</em> Co-author.</li>
+<li><em><em>EMNLP 2026, Industry Track (CORE A</em>)</em>*, accepted. <em>Cheaper Than Frames: An OCR+Keyframe Index as a Perception Layer for GUI-Video Question Answering.</em> Co-author.</li>
+<li><strong>IEEE/ACS AICCSA 2025.</strong> <a href="https://doi.org/10.1109/aiccsa66935.2025.11315270" rel="nofollow">TextAge: Evaluating Large Language Models for Historical Text Dating</a>. Led the LLM strand: zero-shot and chain-of-thought evaluation, plus LoRA fine-tuning of LLaMA 2 7B and Mistral 7B.</li>
+<li><strong>MICAD 2025, Springer.</strong> <em>A Multimodal Deep Learning Framework for Mycetoma Classification: Integrating Vision Transformers, Medical Language Models, and Transfer Learning.</em> ISBN 978-981-95-7425-4.</li>
+<li><strong>WikiJournal of Humanities 2025</strong> (sole author, peer-reviewed): <a href="https://doi.org/10.15347/wjh/2025/edu.13" rel="nofollow">Integrating Generative AI in Wikipedia Classrooms</a> · <a href="https://doi.org/10.15347/wjh/2025/edu.23" rel="nofollow">Beyond Basics: Advanced PetScan Techniques for Improving Wikipedia Articles</a>.</li>
+</ul>
+<p dir="auto">Teaching beyond the day job: 8-week agentic AI course at the University of Hertfordshire; guest lectures at the University of Birmingham; AI strategy adviser to Wikimedia UK; AI panel, Wikimania 2026, Paris.</p>
+<hr>
+<h2 dir="auto">Stack</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Layer</th>
+<th>What I use in production</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Agents</td>
+<td>LangGraph (state, checkpointers, interrupts), MCP / FastMCP, ReAct, A2A, n8n</td>
+</tr>
+<tr>
+<td>Retrieval</td>
+<td>Chunking strategy, OpenAI and Hugging Face embeddings, ChromaDB, FAISS, metadata filters</td>
+</tr>
+<tr>
+<td>Evaluation and safety</td>
+<td>LLM-as-judge, gold sets, RAGAS, DeepEval, Presidio, DeBERTa-v3, Detoxify, audit logs</td>
+</tr>
+<tr>
+<td>Models</td>
+<td>GPT, Claude, Mistral, LLaMA; LoRA; DSPy and GEPA for prompt optimisation</td>
+</tr>
+<tr>
+<td>Serve</td>
+<td>Python, FastAPI, Docker, GitHub Actions, Cloud Run, AWS, Azure, Vertex AI, air-gapped serving</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<hr>
+<h2 dir="auto">Education</h2>
+<p dir="auto"><strong>MSc Data Science, High Distinction</strong> (81.4%, top 3 of 150+), University of Birmingham, 2023-2024. Chevening Scholar (UK Government). Elected Best Student Representative, College of Engineering and Physical Sciences.</p>
+<p dir="auto"><strong>BSc Engineering</strong>, An-Najah National University, 2019.</p></body></html>
